@@ -1,0 +1,5 @@
+sheet_row,Pathway,DCD_NES,DBD_NES,DCD_FDR,DBD_FDR
+3,Oxidative_phosphorylation,-2.8,-1.2,0.001,0.05
+4,Glycolysis,2.5,0.8,0.002,0.15
+5,Fatty_acid_oxidation,-2.1,-0.9,0.005,0.08
+6,Pentose_phosphate,1.9,0.6,0.01,0.2

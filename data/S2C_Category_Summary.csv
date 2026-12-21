@@ -1,0 +1,7 @@
+sheet_row,Category,Full_count,Shown_in_S2A,FDR_threshold
+3,DCD_specific,623,80,0.05
+4,DBD_specific,487,70,0.05
+5,Shared_IRI,1845,50,0.05
+6,Donor_baseline,256,0,n/a
+8,Note: S2A/S2B list the top-ranked representative genes per category;,,,
+9,full category counts (Full_count column) correspond to the Results section.,,,

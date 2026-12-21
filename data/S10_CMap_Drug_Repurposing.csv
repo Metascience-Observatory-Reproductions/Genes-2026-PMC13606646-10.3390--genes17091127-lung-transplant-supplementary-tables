@@ -1,0 +1,13 @@
+sheet_row,Drug,Target,Intervention_Window,CMap_Score,Priority
+3,Ferrostatin-1,GPX4/ferroptosis,DCD,-0.82,High
+4,Necrostatin-1,RIPK1,DCD,-0.78,High
+5,2-DG,HK2/glycolysis,DCD,-0.71,High
+6,Oligomycin,ATP synthase,DCD,-0.68,High
+7,DCA,PDK1,DCD,-0.65,High
+8,VX-765,CASP1,DBD,-0.8,High
+9,Baricitinib,JAK1/2,DBD,-0.76,High
+10,Ruxolitinib,JAK1/2,DBD,-0.72,High
+11,MCC950,NLRP3,DBD,-0.69,High
+12,Disulfiram,caspase-1,DBD,-0.61,High
+13,NAC,antioxidant,Shared,-0.55,Medium
+14,Rapamycin,mTOR,Shared,-0.5,Medium

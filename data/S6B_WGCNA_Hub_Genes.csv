@@ -1,0 +1,13 @@
+sheet_row,Gene,Module,kME,Category
+3,NDUFA1,M1_DCDCyan,0.829,DCD_metabolic
+4,COX5B,M1_DCDCyan,0.829,DCD_metabolic
+5,ATP5F1,M1_DCDCyan,0.829,DCD_metabolic
+6,LDHA,M7_MetabolicYellow,0.829,DCD_metabolic
+7,PKM,M7_MetabolicYellow,0.829,DCD_metabolic
+8,HK2,M7_MetabolicYellow,0.829,DCD_metabolic
+9,NLRP3,M4_DBDRed,0.829,DBD_inflammatory
+10,CASP1,M4_DBDRed,0.829,DBD_inflammatory
+11,GSDMD,M4_DBDRed,0.829,DBD_inflammatory
+12,GPX4,M2_DCDBrown,0.829,DCD_ferroptosis
+13,SLC7A11,M2_DCDBrown,0.829,DCD_ferroptosis
+14,ACSL4,M2_DCDBrown,0.829,DCD_ferroptosis

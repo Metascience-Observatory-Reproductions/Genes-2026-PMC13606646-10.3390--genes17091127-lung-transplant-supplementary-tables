@@ -1,0 +1,4 @@
+sheet_row,Model,AUC,95CI_Lower,95CI_Upper,N_features
+3,Universal,0.75,0.67,0.82,15
+4,DCD_stratified,0.88,0.8,0.95,10
+5,DBD_stratified,0.86,0.78,0.93,8

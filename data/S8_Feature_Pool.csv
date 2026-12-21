@@ -1,0 +1,31 @@
+sheet_row,column,value
+1,A,Supplementary Table S8. Machine-learning feature pool composition
+3,A,Feature category
+3,B,N features
+3,C,Source
+4,A,DCD-specific IRI genes (interaction model)
+4,B,623
+4,C,Table S2A
+5,A,DBD-specific IRI genes (interaction model)
+5,B,487
+5,C,Table S2A
+6,A,Shared-IRI and WGCNA hub features (overlap-adjusted)
+6,B,137
+6,C,"Tables S2A, S6B"
+7,A,Total feature pool
+7,B,1247
+7,C,—
+9,A,WGCNA hub genes included in the feature pool:
+10,A,NDUFA1
+10,B,COX5B
+10,C,ATP5F1
+10,D,LDHA
+10,E,PKM
+10,F,HK2
+10,G,NLRP3
+10,H,CASP1
+10,I,GSDMD
+10,J,GPX4
+10,K,SLC7A11
+10,L,ACSL4
+10,M,FTH1

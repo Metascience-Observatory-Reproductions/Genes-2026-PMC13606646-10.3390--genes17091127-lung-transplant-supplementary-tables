@@ -1,0 +1,20 @@
+sheet_row,Gene_Set,Gene,LASSO_Coef
+3,DCD_signature,NDUFA1,0.3143
+4,DCD_signature,COX5B,0.3116
+5,DCD_signature,ATP5F1,0.0588
+6,DCD_signature,LDHA,0.2977
+7,DCD_signature,PKM,0.0887
+8,DCD_signature,HK2,0.1505
+9,DCD_signature,GPX4,0.2731
+10,DCD_signature,SLC7A11,0.0982
+11,DCD_signature,ACSL4,0.2954
+12,DCD_signature,FTH1,0.2996
+13,DBD_signature,NLRP3,0.2022
+14,DBD_signature,CASP1,0.0519
+15,DBD_signature,GSDMD,0.1361
+16,DBD_signature,CXCL8,0.2351
+17,DBD_signature,IL1B,0.3444
+18,DBD_signature,TNF,0.2395
+19,DBD_signature,CD86,0.1279
+20,DBD_signature,STAT1,0.2402
+21,Shared,"TNF, IL1B, HIF1A",0.212

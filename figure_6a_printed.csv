@@ -1,0 +1,9 @@
+figure_row,workbook_module,DCD,DBD,IRI (Post-Pre),Neutrophil,M1 Mac,OXPHOS,Glycolysis,Ferroptosis,Pyroptosis
+MEbrown,M2_DCDBrown,0.65,-0.15,0.55,0.48,-0.10,-0.52,0.58,0.50,-0.08
+MEblue,M6_SharedBlue,-0.12,0.62,0.48,-0.08,0.55,-0.15,0.10,-0.05,0.60
+MEturquoise,M5_SharedTurquoise,0.08,0.10,0.72,0.25,0.22,-0.45,0.35,0.28,0.30
+MEyellow,M7_MetabolicYellow,0.45,-0.08,0.38,0.15,-0.05,-0.35,0.42,0.40,-0.10
+MEgreen,M3_DBDGreen,-0.08,0.42,0.35,-0.05,0.38,-0.12,0.08,-0.02,0.45
+MEred,M4_DBDRed,0.22,-0.05,0.18,0.35,0.08,-0.20,0.15,0.12,0.05
+MEpink,M8_ImmunePink,-0.05,0.28,0.15,-0.02,0.30,-0.08,0.05,-0.01,0.32
+MEblack,,0.18,0.12,0.25,0.10,0.08,-0.15,0.10,0.08,0.06

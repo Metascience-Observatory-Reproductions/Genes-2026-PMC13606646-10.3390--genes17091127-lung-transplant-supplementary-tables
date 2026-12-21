@@ -1,0 +1,1176 @@
+sheet,sheet_row,row_label,column,value
+S2A_Interaction_Genes,3,GPX4,Interaction_logFC,1.436
+S2A_Interaction_Genes,4,SLC7A11,Interaction_logFC,2.877
+S2A_Interaction_Genes,5,ACSL4,Interaction_logFC,2.33
+S2A_Interaction_Genes,6,FTH1,Interaction_logFC,1.997
+S2A_Interaction_Genes,7,FTL,Interaction_logFC,0.89
+S2A_Interaction_Genes,8,TFRC,Interaction_logFC,0.89
+S2A_Interaction_Genes,9,NCOA4,Interaction_logFC,0.645
+S2A_Interaction_Genes,10,SLC3A2,Interaction_logFC,2.665
+S2A_Interaction_Genes,11,NFE2L2,Interaction_logFC,2.003
+S2A_Interaction_Genes,12,AIFM2,Interaction_logFC,2.27
+S2A_Interaction_Genes,13,DHODH,Interaction_logFC,0.551
+S2A_Interaction_Genes,14,LPCAT3,Interaction_logFC,2.925
+S2A_Interaction_Genes,15,RIPK1,Interaction_logFC,2.581
+S2A_Interaction_Genes,16,RIPK3,Interaction_logFC,1.031
+S2A_Interaction_Genes,17,MLKL,Interaction_logFC,0.955
+S2A_Interaction_Genes,18,ZBP1,Interaction_logFC,0.959
+S2A_Interaction_Genes,19,TNFRSF1A,Interaction_logFC,1.261
+S2A_Interaction_Genes,20,TRADD,Interaction_logFC,1.812
+S2A_Interaction_Genes,21,FADD,Interaction_logFC,1.58
+S2A_Interaction_Genes,22,CFLAR,Interaction_logFC,1.228
+S2A_Interaction_Genes,23,HIF1A,Interaction_logFC,2.03
+S2A_Interaction_Genes,24,ARNT,Interaction_logFC,0.849
+S2A_Interaction_Genes,25,LDHA,Interaction_logFC,1.23
+S2A_Interaction_Genes,26,PKM,Interaction_logFC,1.416
+S2A_Interaction_Genes,27,HK2,Interaction_logFC,1.64
+S2A_Interaction_Genes,28,PDK1,Interaction_logFC,2.463
+S2A_Interaction_Genes,29,SLC2A1,Interaction_logFC,0.999
+S2A_Interaction_Genes,30,PFKFB3,Interaction_logFC,1.786
+S2A_Interaction_Genes,31,ENO1,Interaction_logFC,1.981
+S2A_Interaction_Genes,32,ALDOA,Interaction_logFC,0.616
+S2A_Interaction_Genes,33,GAPDH,Interaction_logFC,2.019
+S2A_Interaction_Genes,34,PGK1,Interaction_logFC,0.926
+S2A_Interaction_Genes,35,NDUFA1,Interaction_logFC,0.663
+S2A_Interaction_Genes,36,NDUFB4,Interaction_logFC,2.872
+S2A_Interaction_Genes,37,NDUFS1,Interaction_logFC,2.914
+S2A_Interaction_Genes,38,COX5B,Interaction_logFC,2.521
+S2A_Interaction_Genes,39,COX4I1,Interaction_logFC,1.262
+S2A_Interaction_Genes,40,ATP5F1,Interaction_logFC,0.744
+S2A_Interaction_Genes,41,UQCRC2,Interaction_logFC,2.211
+S2A_Interaction_Genes,42,PPARA,Interaction_logFC,1.6
+S2A_Interaction_Genes,43,PPARGC1A,Interaction_logFC,0.805
+S2A_Interaction_Genes,44,TFAM,Interaction_logFC,1.738
+S2A_Interaction_Genes,45,CPT1A,Interaction_logFC,0.586
+S2A_Interaction_Genes,46,CPT2,Interaction_logFC,2.773
+S2A_Interaction_Genes,47,ACADVL,Interaction_logFC,1.147
+S2A_Interaction_Genes,48,SLC7A5,Interaction_logFC,2.156
+S2A_Interaction_Genes,49,ABCB6,Interaction_logFC,1.279
+S2A_Interaction_Genes,50,ABCG2,Interaction_logFC,1.8
+S2A_Interaction_Genes,51,SREBF1,Interaction_logFC,1.867
+S2A_Interaction_Genes,52,SREBF2,Interaction_logFC,0.962
+S2A_Interaction_Genes,53,DDIT3,Interaction_logFC,2.924
+S2A_Interaction_Genes,54,ATF4,Interaction_logFC,2.438
+S2A_Interaction_Genes,55,FASN,Interaction_logFC,2.849
+S2A_Interaction_Genes,56,SCD,Interaction_logFC,2.737
+S2A_Interaction_Genes,57,ELOVL6,Interaction_logFC,1.995
+S2A_Interaction_Genes,58,PLA2G6,Interaction_logFC,2.805
+S2A_Interaction_Genes,59,SCARB1,Interaction_logFC,0.721
+S2A_Interaction_Genes,60,LPL,Interaction_logFC,0.99
+S2A_Interaction_Genes,61,MFN2,Interaction_logFC,0.613
+S2A_Interaction_Genes,62,OPA1,Interaction_logFC,1.313
+S2A_Interaction_Genes,63,DNM1L,Interaction_logFC,1.472
+S2A_Interaction_Genes,64,PINK1,Interaction_logFC,1.178
+S2A_Interaction_Genes,65,PARK2,Interaction_logFC,2.572
+S2A_Interaction_Genes,66,BNIP3,Interaction_logFC,1.392
+S2A_Interaction_Genes,67,GLS,Interaction_logFC,1.202
+S2A_Interaction_Genes,68,GLUD1,Interaction_logFC,1.857
+S2A_Interaction_Genes,69,GOT1,Interaction_logFC,0.852
+S2A_Interaction_Genes,70,GOT2,Interaction_logFC,2.505
+S2A_Interaction_Genes,71,MDH2,Interaction_logFC,0.686
+S2A_Interaction_Genes,72,IDH3A,Interaction_logFC,2.967
+S2A_Interaction_Genes,73,SUCLA2,Interaction_logFC,2.431
+S2A_Interaction_Genes,74,PDK4,Interaction_logFC,0.997
+S2A_Interaction_Genes,75,P2RX7,Interaction_logFC,0.514
+S2A_Interaction_Genes,76,NT5E,Interaction_logFC,2.539
+S2A_Interaction_Genes,77,ADORA2A,Interaction_logFC,2.267
+S2A_Interaction_Genes,78,SLC29A1,Interaction_logFC,2.323
+S2A_Interaction_Genes,79,AK1,Interaction_logFC,2.428
+S2A_Interaction_Genes,80,NME1,Interaction_logFC,0.685
+S2A_Interaction_Genes,81,GUK1,Interaction_logFC,1.396
+S2A_Interaction_Genes,82,POLR2A,Interaction_logFC,0.79
+S2A_Interaction_Genes,83,NLRP3,Interaction_logFC,-0.842
+S2A_Interaction_Genes,84,NLRP1,Interaction_logFC,-1.442
+S2A_Interaction_Genes,85,AIM2,Interaction_logFC,-2.173
+S2A_Interaction_Genes,86,PYCARD,Interaction_logFC,-2.841
+S2A_Interaction_Genes,87,CASP1,Interaction_logFC,-2.223
+S2A_Interaction_Genes,88,CASP4,Interaction_logFC,-2.187
+S2A_Interaction_Genes,89,GSDMD,Interaction_logFC,-1.176
+S2A_Interaction_Genes,90,GSDME,Interaction_logFC,-1.406
+S2A_Interaction_Genes,91,MEFV,Interaction_logFC,-0.782
+S2A_Interaction_Genes,92,NEK7,Interaction_logFC,-1.819
+S2A_Interaction_Genes,93,NLRC4,Interaction_logFC,-2.701
+S2A_Interaction_Genes,94,SCAF11,Interaction_logFC,-1.217
+S2A_Interaction_Genes,95,BAX,Interaction_logFC,-1.098
+S2A_Interaction_Genes,96,BAK1,Interaction_logFC,-1.597
+S2A_Interaction_Genes,97,CASP3,Interaction_logFC,-1.073
+S2A_Interaction_Genes,98,CASP6,Interaction_logFC,-1.766
+S2A_Interaction_Genes,99,CASP7,Interaction_logFC,-1.693
+S2A_Interaction_Genes,100,CASP9,Interaction_logFC,-1.931
+S2A_Interaction_Genes,101,CASP8,Interaction_logFC,-2.936
+S2A_Interaction_Genes,102,BCL2,Interaction_logFC,-2.73
+S2A_Interaction_Genes,103,BCL2L1,Interaction_logFC,-2.921
+S2A_Interaction_Genes,104,MCL1,Interaction_logFC,-1.409
+S2A_Interaction_Genes,105,BID,Interaction_logFC,-2.214
+S2A_Interaction_Genes,106,BCL2L11,Interaction_logFC,-1.729
+S2A_Interaction_Genes,107,BBC3,Interaction_logFC,-0.731
+S2A_Interaction_Genes,108,PMAIP1,Interaction_logFC,-2.377
+S2A_Interaction_Genes,109,CYCS,Interaction_logFC,-1.974
+S2A_Interaction_Genes,110,APAF1,Interaction_logFC,-1.111
+S2A_Interaction_Genes,111,XIAP,Interaction_logFC,-2.428
+S2A_Interaction_Genes,112,BIRC5,Interaction_logFC,-2.808
+S2A_Interaction_Genes,113,IL1B,Interaction_logFC,-2.276
+S2A_Interaction_Genes,114,IL18,Interaction_logFC,-2.597
+S2A_Interaction_Genes,115,IL1A,Interaction_logFC,-0.676
+S2A_Interaction_Genes,116,IL6,Interaction_logFC,-0.98
+S2A_Interaction_Genes,117,TNF,Interaction_logFC,-1.416
+S2A_Interaction_Genes,118,CXCL8,Interaction_logFC,-0.821
+S2A_Interaction_Genes,119,CCL2,Interaction_logFC,-0.991
+S2A_Interaction_Genes,120,CCL5,Interaction_logFC,-2.534
+S2A_Interaction_Genes,121,CXCL10,Interaction_logFC,-0.769
+S2A_Interaction_Genes,122,LTA,Interaction_logFC,-1.652
+S2A_Interaction_Genes,123,CSF2,Interaction_logFC,-0.981
+S2A_Interaction_Genes,124,IFNG,Interaction_logFC,-0.76
+S2A_Interaction_Genes,125,NFKB1,Interaction_logFC,-2.205
+S2A_Interaction_Genes,126,RELA,Interaction_logFC,-2.725
+S2A_Interaction_Genes,127,NFKBIA,Interaction_logFC,-2.43
+S2A_Interaction_Genes,128,TLR4,Interaction_logFC,-1.932
+S2A_Interaction_Genes,129,TLR2,Interaction_logFC,-0.955
+S2A_Interaction_Genes,130,MYD88,Interaction_logFC,-0.848
+S2A_Interaction_Genes,131,TRAF6,Interaction_logFC,-2.983
+S2A_Interaction_Genes,132,IRAK1,Interaction_logFC,-1.723
+S2A_Interaction_Genes,133,HMGB1,Interaction_logFC,-1.956
+S2A_Interaction_Genes,134,S100A8,Interaction_logFC,-2.445
+S2A_Interaction_Genes,135,S100A9,Interaction_logFC,-2.7
+S2A_Interaction_Genes,136,HSP90AA1,Interaction_logFC,-2.156
+S2A_Interaction_Genes,137,CD86,Interaction_logFC,-0.643
+S2A_Interaction_Genes,138,STAT1,Interaction_logFC,-2.192
+S2A_Interaction_Genes,139,ITGAM,Interaction_logFC,-1.703
+S2A_Interaction_Genes,140,CD14,Interaction_logFC,-1.242
+S2A_Interaction_Genes,141,FCGR3A,Interaction_logFC,-2.091
+S2A_Interaction_Genes,142,LST1,Interaction_logFC,-0.571
+S2A_Interaction_Genes,143,CLEC7A,Interaction_logFC,-0.594
+S2A_Interaction_Genes,144,CD68,Interaction_logFC,-2.371
+S2A_Interaction_Genes,145,LCP2,Interaction_logFC,-1.757
+S2A_Interaction_Genes,146,PTPRC,Interaction_logFC,-2.248
+S2A_Interaction_Genes,147,MMP9,Interaction_logFC,-2.288
+S2A_Interaction_Genes,148,ELANE,Interaction_logFC,-2.908
+S2A_Interaction_Genes,149,MPO,Interaction_logFC,-1.476
+S2A_Interaction_Genes,150,PADI4,Interaction_logFC,-1.743
+S2A_Interaction_Genes,151,SELL,Interaction_logFC,-2.871
+S2A_Interaction_Genes,152,CXCR2,Interaction_logFC,-2.303
+S2A_Interaction_Genes,153,HMOX1,Interaction_logFC,0.245
+S2A_Interaction_Genes,154,NQO1,Interaction_logFC,-0.156
+S2A_Interaction_Genes,155,GCLC,Interaction_logFC,-0.213
+S2A_Interaction_Genes,156,GCLM,Interaction_logFC,-0.006
+S2A_Interaction_Genes,157,SOD1,Interaction_logFC,0.291
+S2A_Interaction_Genes,158,CAT,Interaction_logFC,-0.155
+S2A_Interaction_Genes,159,GPX1,Interaction_logFC,0.103
+S2A_Interaction_Genes,160,TXN,Interaction_logFC,0.157
+S2A_Interaction_Genes,161,PRDX1,Interaction_logFC,-0.157
+S2A_Interaction_Genes,162,TXNRD1,Interaction_logFC,0.137
+S2A_Interaction_Genes,163,HSPA1A,Interaction_logFC,-0.079
+S2A_Interaction_Genes,164,HSPA5,Interaction_logFC,0.079
+S2A_Interaction_Genes,165,HSPB1,Interaction_logFC,0.08
+S2A_Interaction_Genes,166,HSP90AB1,Interaction_logFC,0.021
+S2A_Interaction_Genes,167,DNAJB1,Interaction_logFC,-0.246
+S2A_Interaction_Genes,168,HSF1,Interaction_logFC,0.201
+S2A_Interaction_Genes,169,HSPH1,Interaction_logFC,-0.108
+S2A_Interaction_Genes,170,AHSA1,Interaction_logFC,-0.188
+S2A_Interaction_Genes,171,MAPK1,Interaction_logFC,-0.276
+S2A_Interaction_Genes,172,MAPK8,Interaction_logFC,0.055
+S2A_Interaction_Genes,173,MAPK14,Interaction_logFC,0.107
+S2A_Interaction_Genes,174,DUSP1,Interaction_logFC,-0.29
+S2A_Interaction_Genes,175,JUN,Interaction_logFC,0.007
+S2A_Interaction_Genes,176,FOS,Interaction_logFC,-0.164
+S2A_Interaction_Genes,177,ATF3,Interaction_logFC,0.087
+S2A_Interaction_Genes,178,EGR1,Interaction_logFC,-0.195
+S2A_Interaction_Genes,179,MAP1LC3B,Interaction_logFC,0.115
+S2A_Interaction_Genes,180,SQSTM1,Interaction_logFC,-0.068
+S2A_Interaction_Genes,181,BECN1,Interaction_logFC,0.262
+S2A_Interaction_Genes,182,ATG5,Interaction_logFC,-0.217
+S2A_Interaction_Genes,183,ATG7,Interaction_logFC,-0.095
+S2A_Interaction_Genes,184,ATG12,Interaction_logFC,-0.232
+S2A_Interaction_Genes,185,LAMP1,Interaction_logFC,0.255
+S2A_Interaction_Genes,186,CTSB,Interaction_logFC,0.226
+S2A_Interaction_Genes,187,CDKN1A,Interaction_logFC,-0.145
+S2A_Interaction_Genes,188,GADD45A,Interaction_logFC,0.096
+S2A_Interaction_Genes,189,MDM2,Interaction_logFC,0.19
+S2A_Interaction_Genes,190,DDB2,Interaction_logFC,0.033
+S2A_Interaction_Genes,191,XPC,Interaction_logFC,0.018
+S2A_Interaction_Genes,192,RAD51,Interaction_logFC,-0.155
+S2A_Interaction_Genes,193,C3,Interaction_logFC,-0.244
+S2A_Interaction_Genes,194,C1QA,Interaction_logFC,0.238
+S2A_Interaction_Genes,195,C1QB,Interaction_logFC,0.24
+S2A_Interaction_Genes,196,SERPINE1,Interaction_logFC,0.08
+S2A_Interaction_Genes,197,SELE,Interaction_logFC,-0.097
+S2A_Interaction_Genes,198,ICAM1,Interaction_logFC,-0.09
+S2A_Interaction_Genes,199,VCAM1,Interaction_logFC,0.136
+S2A_Interaction_Genes,200,VWF,Interaction_logFC,0.238
+S2A_Interaction_Genes,201,THBS1,Interaction_logFC,0.232
+S2A_Interaction_Genes,202,EDN1,Interaction_logFC,0.168
+S2A_Interaction_Genes,3,GPX4,FDR,0.025717
+S2A_Interaction_Genes,4,SLC7A11,FDR,0.003457
+S2A_Interaction_Genes,5,ACSL4,FDR,0.006549
+S2A_Interaction_Genes,6,FTH1,FDR,0.035952
+S2A_Interaction_Genes,7,FTL,FDR,0.024297
+S2A_Interaction_Genes,8,TFRC,FDR,0.000467
+S2A_Interaction_Genes,9,NCOA4,FDR,0.004149
+S2A_Interaction_Genes,10,SLC3A2,FDR,0.026574
+S2A_Interaction_Genes,11,NFE2L2,FDR,0.000302
+S2A_Interaction_Genes,12,AIFM2,FDR,0.006516
+S2A_Interaction_Genes,13,DHODH,FDR,0.021994
+S2A_Interaction_Genes,14,LPCAT3,FDR,0.027707
+S2A_Interaction_Genes,15,RIPK1,FDR,0.026113
+S2A_Interaction_Genes,16,RIPK3,FDR,0.009048
+S2A_Interaction_Genes,17,MLKL,FDR,0.028516
+S2A_Interaction_Genes,18,ZBP1,FDR,0.009566
+S2A_Interaction_Genes,19,TNFRSF1A,FDR,0.013083
+S2A_Interaction_Genes,20,TRADD,FDR,0.029885
+S2A_Interaction_Genes,21,FADD,FDR,0.02602
+S2A_Interaction_Genes,22,CFLAR,FDR,0.033984
+S2A_Interaction_Genes,23,HIF1A,FDR,0.026339
+S2A_Interaction_Genes,24,ARNT,FDR,0.022776
+S2A_Interaction_Genes,25,LDHA,FDR,0.003838
+S2A_Interaction_Genes,26,PKM,FDR,0.014772
+S2A_Interaction_Genes,27,HK2,FDR,0.010682
+S2A_Interaction_Genes,28,PDK1,FDR,0.009835
+S2A_Interaction_Genes,29,SLC2A1,FDR,0.038923
+S2A_Interaction_Genes,30,PFKFB3,FDR,0.015785
+S2A_Interaction_Genes,31,ENO1,FDR,0.035693
+S2A_Interaction_Genes,32,ALDOA,FDR,0.025282
+S2A_Interaction_Genes,33,GAPDH,FDR,0.031813
+S2A_Interaction_Genes,34,PGK1,FDR,0.020155
+S2A_Interaction_Genes,35,NDUFA1,FDR,0.023118
+S2A_Interaction_Genes,36,NDUFB4,FDR,0.019751
+S2A_Interaction_Genes,37,NDUFS1,FDR,0.00789
+S2A_Interaction_Genes,38,COX5B,FDR,0.028926
+S2A_Interaction_Genes,39,COX4I1,FDR,0.011303
+S2A_Interaction_Genes,40,ATP5F1,FDR,0.00107
+S2A_Interaction_Genes,41,UQCRC2,FDR,0.025854
+S2A_Interaction_Genes,42,PPARA,FDR,0.007167
+S2A_Interaction_Genes,43,PPARGC1A,FDR,0.037624
+S2A_Interaction_Genes,44,TFAM,FDR,0.038162
+S2A_Interaction_Genes,45,CPT1A,FDR,0.036603
+S2A_Interaction_Genes,46,CPT2,FDR,0.014869
+S2A_Interaction_Genes,47,ACADVL,FDR,0.000717
+S2A_Interaction_Genes,48,SLC7A5,FDR,0.03714
+S2A_Interaction_Genes,49,ABCB6,FDR,0.017185
+S2A_Interaction_Genes,50,ABCG2,FDR,0.03867
+S2A_Interaction_Genes,51,SREBF1,FDR,0.038548
+S2A_Interaction_Genes,52,SREBF2,FDR,0.034135
+S2A_Interaction_Genes,53,DDIT3,FDR,0.011849
+S2A_Interaction_Genes,54,ATF4,FDR,0.015465
+S2A_Interaction_Genes,55,FASN,FDR,0.03406
+S2A_Interaction_Genes,56,SCD,FDR,0.012745
+S2A_Interaction_Genes,57,ELOVL6,FDR,0.006863
+S2A_Interaction_Genes,58,PLA2G6,FDR,0.022316
+S2A_Interaction_Genes,59,SCARB1,FDR,0.037453
+S2A_Interaction_Genes,60,LPL,FDR,0.027872
+S2A_Interaction_Genes,61,MFN2,FDR,0.022845
+S2A_Interaction_Genes,62,OPA1,FDR,0.003977
+S2A_Interaction_Genes,63,DNM1L,FDR,0.024639
+S2A_Interaction_Genes,64,PINK1,FDR,0.039603
+S2A_Interaction_Genes,65,PARK2,FDR,0.005689
+S2A_Interaction_Genes,66,BNIP3,FDR,0.020781
+S2A_Interaction_Genes,67,GLS,FDR,0.035107
+S2A_Interaction_Genes,68,GLUD1,FDR,0.029657
+S2A_Interaction_Genes,69,GOT1,FDR,0.027911
+S2A_Interaction_Genes,70,GOT2,FDR,0.028129
+S2A_Interaction_Genes,71,MDH2,FDR,0.014444
+S2A_Interaction_Genes,72,IDH3A,FDR,0.011814
+S2A_Interaction_Genes,73,SUCLA2,FDR,0.032394
+S2A_Interaction_Genes,74,PDK4,FDR,0.032424
+S2A_Interaction_Genes,75,P2RX7,FDR,0.034696
+S2A_Interaction_Genes,76,NT5E,FDR,0.036538
+S2A_Interaction_Genes,77,ADORA2A,FDR,0.020503
+S2A_Interaction_Genes,78,SLC29A1,FDR,0.020111
+S2A_Interaction_Genes,79,AK1,FDR,0.031952
+S2A_Interaction_Genes,80,NME1,FDR,0.026034
+S2A_Interaction_Genes,81,GUK1,FDR,0.028108
+S2A_Interaction_Genes,82,POLR2A,FDR,0.031852
+S2A_Interaction_Genes,83,NLRP3,FDR,0.035611
+S2A_Interaction_Genes,84,NLRP1,FDR,0.013586
+S2A_Interaction_Genes,85,AIM2,FDR,0.015086
+S2A_Interaction_Genes,86,PYCARD,FDR,0.00385
+S2A_Interaction_Genes,87,CASP1,FDR,0.023173
+S2A_Interaction_Genes,88,CASP4,FDR,0.001534
+S2A_Interaction_Genes,89,GSDMD,FDR,0.018677
+S2A_Interaction_Genes,90,GSDME,FDR,0.021752
+S2A_Interaction_Genes,91,MEFV,FDR,0.011533
+S2A_Interaction_Genes,92,NEK7,FDR,0.023674
+S2A_Interaction_Genes,93,NLRC4,FDR,0.001317
+S2A_Interaction_Genes,94,SCAF11,FDR,0.00159
+S2A_Interaction_Genes,95,BAX,FDR,0.032922
+S2A_Interaction_Genes,96,BAK1,FDR,0.014472
+S2A_Interaction_Genes,97,CASP3,FDR,0.00517
+S2A_Interaction_Genes,98,CASP6,FDR,0.020938
+S2A_Interaction_Genes,99,CASP7,FDR,0.030823
+S2A_Interaction_Genes,100,CASP9,FDR,0.008711
+S2A_Interaction_Genes,101,CASP8,FDR,0.024953
+S2A_Interaction_Genes,102,BCL2,FDR,0.003505
+S2A_Interaction_Genes,103,BCL2L1,FDR,0.002162
+S2A_Interaction_Genes,104,MCL1,FDR,0.021301
+S2A_Interaction_Genes,105,BID,FDR,0.021671
+S2A_Interaction_Genes,106,BCL2L11,FDR,0.025533
+S2A_Interaction_Genes,107,BBC3,FDR,0.029071
+S2A_Interaction_Genes,108,PMAIP1,FDR,0.039036
+S2A_Interaction_Genes,109,CYCS,FDR,0.0207
+S2A_Interaction_Genes,110,APAF1,FDR,0.012986
+S2A_Interaction_Genes,111,XIAP,FDR,0.031828
+S2A_Interaction_Genes,112,BIRC5,FDR,0.010906
+S2A_Interaction_Genes,113,IL1B,FDR,0.017615
+S2A_Interaction_Genes,114,IL18,FDR,0.00323
+S2A_Interaction_Genes,115,IL1A,FDR,0.001111
+S2A_Interaction_Genes,116,IL6,FDR,0.03851
+S2A_Interaction_Genes,117,TNF,FDR,0.033456
+S2A_Interaction_Genes,118,CXCL8,FDR,0.027869
+S2A_Interaction_Genes,119,CCL2,FDR,0.016417
+S2A_Interaction_Genes,120,CCL5,FDR,0.007014
+S2A_Interaction_Genes,121,CXCL10,FDR,0.006342
+S2A_Interaction_Genes,122,LTA,FDR,0.010085
+S2A_Interaction_Genes,123,CSF2,FDR,0.022014
+S2A_Interaction_Genes,124,IFNG,FDR,0.028612
+S2A_Interaction_Genes,125,NFKB1,FDR,0.026442
+S2A_Interaction_Genes,126,RELA,FDR,0.011269
+S2A_Interaction_Genes,127,NFKBIA,FDR,0.038199
+S2A_Interaction_Genes,128,TLR4,FDR,0.029542
+S2A_Interaction_Genes,129,TLR2,FDR,0.022219
+S2A_Interaction_Genes,130,MYD88,FDR,0.024508
+S2A_Interaction_Genes,131,TRAF6,FDR,0.016842
+S2A_Interaction_Genes,132,IRAK1,FDR,0.009984
+S2A_Interaction_Genes,133,HMGB1,FDR,0.014303
+S2A_Interaction_Genes,134,S100A8,FDR,0.030338
+S2A_Interaction_Genes,135,S100A9,FDR,0.000674
+S2A_Interaction_Genes,136,HSP90AA1,FDR,0.004731
+S2A_Interaction_Genes,137,CD86,FDR,0.001936
+S2A_Interaction_Genes,138,STAT1,FDR,0.001725
+S2A_Interaction_Genes,139,ITGAM,FDR,0.034233
+S2A_Interaction_Genes,140,CD14,FDR,0.028176
+S2A_Interaction_Genes,141,FCGR3A,FDR,0.01902
+S2A_Interaction_Genes,142,LST1,FDR,0.004004
+S2A_Interaction_Genes,143,CLEC7A,FDR,0.019715
+S2A_Interaction_Genes,144,CD68,FDR,0.018992
+S2A_Interaction_Genes,145,LCP2,FDR,0.007011
+S2A_Interaction_Genes,146,PTPRC,FDR,0.017411
+S2A_Interaction_Genes,147,MMP9,FDR,0.016
+S2A_Interaction_Genes,148,ELANE,FDR,0.024672
+S2A_Interaction_Genes,149,MPO,FDR,0.02544
+S2A_Interaction_Genes,150,PADI4,FDR,0.001908
+S2A_Interaction_Genes,151,SELL,FDR,0.015047
+S2A_Interaction_Genes,152,CXCR2,FDR,0.025072
+S2A_Interaction_Genes,153,HMOX1,FDR,0.452195
+S2A_Interaction_Genes,154,NQO1,FDR,0.699543
+S2A_Interaction_Genes,155,GCLC,FDR,0.561086
+S2A_Interaction_Genes,156,GCLM,FDR,0.214054
+S2A_Interaction_Genes,157,SOD1,FDR,0.149398
+S2A_Interaction_Genes,158,CAT,FDR,0.549693
+S2A_Interaction_Genes,159,GPX1,FDR,0.118558
+S2A_Interaction_Genes,160,TXN,FDR,0.510043
+S2A_Interaction_Genes,161,PRDX1,FDR,0.758161
+S2A_Interaction_Genes,162,TXNRD1,FDR,0.502832
+S2A_Interaction_Genes,163,HSPA1A,FDR,0.371719
+S2A_Interaction_Genes,164,HSPA5,FDR,0.550302
+S2A_Interaction_Genes,165,HSPB1,FDR,0.420777
+S2A_Interaction_Genes,166,HSP90AB1,FDR,0.481932
+S2A_Interaction_Genes,167,DNAJB1,FDR,0.759025
+S2A_Interaction_Genes,168,HSF1,FDR,0.370272
+S2A_Interaction_Genes,169,HSPH1,FDR,0.772833
+S2A_Interaction_Genes,170,AHSA1,FDR,0.733745
+S2A_Interaction_Genes,171,MAPK1,FDR,0.237054
+S2A_Interaction_Genes,172,MAPK8,FDR,0.148553
+S2A_Interaction_Genes,173,MAPK14,FDR,0.170545
+S2A_Interaction_Genes,174,DUSP1,FDR,0.112755
+S2A_Interaction_Genes,175,JUN,FDR,0.16611
+S2A_Interaction_Genes,176,FOS,FDR,0.578105
+S2A_Interaction_Genes,177,ATF3,FDR,0.149832
+S2A_Interaction_Genes,178,EGR1,FDR,0.323283
+S2A_Interaction_Genes,179,MAP1LC3B,FDR,0.691413
+S2A_Interaction_Genes,180,SQSTM1,FDR,0.11629
+S2A_Interaction_Genes,181,BECN1,FDR,0.670128
+S2A_Interaction_Genes,182,ATG5,FDR,0.297298
+S2A_Interaction_Genes,183,ATG7,FDR,0.182715
+S2A_Interaction_Genes,184,ATG12,FDR,0.587716
+S2A_Interaction_Genes,185,LAMP1,FDR,0.54026
+S2A_Interaction_Genes,186,CTSB,FDR,0.71423
+S2A_Interaction_Genes,187,CDKN1A,FDR,0.61455
+S2A_Interaction_Genes,188,GADD45A,FDR,0.662437
+S2A_Interaction_Genes,189,MDM2,FDR,0.297424
+S2A_Interaction_Genes,190,DDB2,FDR,0.224208
+S2A_Interaction_Genes,191,XPC,FDR,0.62543
+S2A_Interaction_Genes,192,RAD51,FDR,0.664784
+S2A_Interaction_Genes,193,C3,FDR,0.793354
+S2A_Interaction_Genes,194,C1QA,FDR,0.388832
+S2A_Interaction_Genes,195,C1QB,FDR,0.360413
+S2A_Interaction_Genes,196,SERPINE1,FDR,0.643489
+S2A_Interaction_Genes,197,SELE,FDR,0.338562
+S2A_Interaction_Genes,198,ICAM1,FDR,0.75153
+S2A_Interaction_Genes,199,VCAM1,FDR,0.700889
+S2A_Interaction_Genes,200,VWF,FDR,0.400296
+S2A_Interaction_Genes,201,THBS1,FDR,0.62561
+S2A_Interaction_Genes,202,EDN1,FDR,0.62818
+S2B_Four_Quadrant,3,GPX4,DCD_logFC,0.758
+S2B_Four_Quadrant,4,SLC7A11,DCD_logFC,2.756
+S2B_Four_Quadrant,5,ACSL4,DCD_logFC,1.763
+S2B_Four_Quadrant,6,FTH1,DCD_logFC,2.566
+S2B_Four_Quadrant,7,FTL,DCD_logFC,1.3
+S2B_Four_Quadrant,8,TFRC,DCD_logFC,2.739
+S2B_Four_Quadrant,9,NCOA4,DCD_logFC,1.473
+S2B_Four_Quadrant,10,SLC3A2,DCD_logFC,0.527
+S2B_Four_Quadrant,11,NFE2L2,DCD_logFC,2.763
+S2B_Four_Quadrant,12,AIFM2,DCD_logFC,0.728
+S2B_Four_Quadrant,13,DHODH,DCD_logFC,1.298
+S2B_Four_Quadrant,14,LPCAT3,DCD_logFC,2.875
+S2B_Four_Quadrant,15,RIPK1,DCD_logFC,2.877
+S2B_Four_Quadrant,16,RIPK3,DCD_logFC,1.934
+S2B_Four_Quadrant,17,MLKL,DCD_logFC,2.08
+S2B_Four_Quadrant,18,ZBP1,DCD_logFC,1.621
+S2B_Four_Quadrant,19,TNFRSF1A,DCD_logFC,1.233
+S2B_Four_Quadrant,20,TRADD,DCD_logFC,1.322
+S2B_Four_Quadrant,21,FADD,DCD_logFC,2.181
+S2B_Four_Quadrant,22,CFLAR,DCD_logFC,2.381
+S2B_Four_Quadrant,23,HIF1A,DCD_logFC,2.479
+S2B_Four_Quadrant,24,ARNT,DCD_logFC,2.474
+S2B_Four_Quadrant,25,LDHA,DCD_logFC,0.728
+S2B_Four_Quadrant,26,PKM,DCD_logFC,1.736
+S2B_Four_Quadrant,27,HK2,DCD_logFC,0.644
+S2B_Four_Quadrant,28,PDK1,DCD_logFC,1.874
+S2B_Four_Quadrant,29,SLC2A1,DCD_logFC,1.604
+S2B_Four_Quadrant,30,PFKFB3,DCD_logFC,2.719
+S2B_Four_Quadrant,31,ENO1,DCD_logFC,1.377
+S2B_Four_Quadrant,32,ALDOA,DCD_logFC,0.793
+S2B_Four_Quadrant,33,GAPDH,DCD_logFC,0.857
+S2B_Four_Quadrant,34,PGK1,DCD_logFC,2.404
+S2B_Four_Quadrant,35,NDUFA1,DCD_logFC,2.046
+S2B_Four_Quadrant,36,NDUFB4,DCD_logFC,0.753
+S2B_Four_Quadrant,37,NDUFS1,DCD_logFC,0.71
+S2B_Four_Quadrant,38,COX5B,DCD_logFC,2.252
+S2B_Four_Quadrant,39,COX4I1,DCD_logFC,0.682
+S2B_Four_Quadrant,40,ATP5F1,DCD_logFC,2.555
+S2B_Four_Quadrant,41,UQCRC2,DCD_logFC,2.266
+S2B_Four_Quadrant,42,PPARA,DCD_logFC,0.703
+S2B_Four_Quadrant,43,PPARGC1A,DCD_logFC,0.712
+S2B_Four_Quadrant,44,TFAM,DCD_logFC,2.967
+S2B_Four_Quadrant,45,CPT1A,DCD_logFC,1.436
+S2B_Four_Quadrant,46,CPT2,DCD_logFC,1.427
+S2B_Four_Quadrant,47,ACADVL,DCD_logFC,2.532
+S2B_Four_Quadrant,48,SLC7A5,DCD_logFC,2.868
+S2B_Four_Quadrant,49,ABCB6,DCD_logFC,2.965
+S2B_Four_Quadrant,50,ABCG2,DCD_logFC,2.383
+S2B_Four_Quadrant,51,SREBF1,DCD_logFC,1.441
+S2B_Four_Quadrant,52,SREBF2,DCD_logFC,0.709
+S2B_Four_Quadrant,53,DDIT3,DCD_logFC,2.443
+S2B_Four_Quadrant,54,ATF4,DCD_logFC,1.896
+S2B_Four_Quadrant,55,FASN,DCD_logFC,1.561
+S2B_Four_Quadrant,56,SCD,DCD_logFC,2.766
+S2B_Four_Quadrant,57,ELOVL6,DCD_logFC,0.778
+S2B_Four_Quadrant,58,PLA2G6,DCD_logFC,1.732
+S2B_Four_Quadrant,59,SCARB1,DCD_logFC,0.528
+S2B_Four_Quadrant,60,LPL,DCD_logFC,1.672
+S2B_Four_Quadrant,61,MFN2,DCD_logFC,0.641
+S2B_Four_Quadrant,62,OPA1,DCD_logFC,0.797
+S2B_Four_Quadrant,63,DNM1L,DCD_logFC,0.794
+S2B_Four_Quadrant,64,PINK1,DCD_logFC,2.123
+S2B_Four_Quadrant,65,PARK2,DCD_logFC,2.365
+S2B_Four_Quadrant,66,BNIP3,DCD_logFC,1.958
+S2B_Four_Quadrant,67,GLS,DCD_logFC,2.905
+S2B_Four_Quadrant,68,GLUD1,DCD_logFC,1.437
+S2B_Four_Quadrant,69,GOT1,DCD_logFC,1.214
+S2B_Four_Quadrant,70,GOT2,DCD_logFC,2.671
+S2B_Four_Quadrant,71,MDH2,DCD_logFC,1.059
+S2B_Four_Quadrant,72,IDH3A,DCD_logFC,2.908
+S2B_Four_Quadrant,73,SUCLA2,DCD_logFC,0.53
+S2B_Four_Quadrant,74,PDK4,DCD_logFC,2.925
+S2B_Four_Quadrant,75,P2RX7,DCD_logFC,0.608
+S2B_Four_Quadrant,76,NT5E,DCD_logFC,2.728
+S2B_Four_Quadrant,77,ADORA2A,DCD_logFC,1.819
+S2B_Four_Quadrant,78,SLC29A1,DCD_logFC,2.982
+S2B_Four_Quadrant,79,AK1,DCD_logFC,0.684
+S2B_Four_Quadrant,80,NME1,DCD_logFC,1.885
+S2B_Four_Quadrant,81,GUK1,DCD_logFC,2.923
+S2B_Four_Quadrant,82,POLR2A,DCD_logFC,1.808
+S2B_Four_Quadrant,83,NLRP3,DCD_logFC,0.129
+S2B_Four_Quadrant,84,NLRP1,DCD_logFC,0.196
+S2B_Four_Quadrant,85,AIM2,DCD_logFC,-0.045
+S2B_Four_Quadrant,86,PYCARD,DCD_logFC,0.128
+S2B_Four_Quadrant,87,CASP1,DCD_logFC,0.084
+S2B_Four_Quadrant,88,CASP4,DCD_logFC,0.401
+S2B_Four_Quadrant,89,GSDMD,DCD_logFC,-0.455
+S2B_Four_Quadrant,90,GSDME,DCD_logFC,-0.219
+S2B_Four_Quadrant,91,MEFV,DCD_logFC,0.45
+S2B_Four_Quadrant,92,NEK7,DCD_logFC,0.39
+S2B_Four_Quadrant,93,NLRC4,DCD_logFC,-0.044
+S2B_Four_Quadrant,94,SCAF11,DCD_logFC,0.12
+S2B_Four_Quadrant,95,BAX,DCD_logFC,-0.223
+S2B_Four_Quadrant,96,BAK1,DCD_logFC,-0.312
+S2B_Four_Quadrant,97,CASP3,DCD_logFC,-0.036
+S2B_Four_Quadrant,98,CASP6,DCD_logFC,-0.147
+S2B_Four_Quadrant,99,CASP7,DCD_logFC,0.084
+S2B_Four_Quadrant,100,CASP9,DCD_logFC,-0.422
+S2B_Four_Quadrant,101,CASP8,DCD_logFC,0.474
+S2B_Four_Quadrant,102,BCL2,DCD_logFC,0.486
+S2B_Four_Quadrant,103,BCL2L1,DCD_logFC,0.198
+S2B_Four_Quadrant,104,MCL1,DCD_logFC,0.036
+S2B_Four_Quadrant,105,BID,DCD_logFC,-0.19
+S2B_Four_Quadrant,106,BCL2L11,DCD_logFC,0.314
+S2B_Four_Quadrant,107,BBC3,DCD_logFC,0.185
+S2B_Four_Quadrant,108,PMAIP1,DCD_logFC,-0.337
+S2B_Four_Quadrant,109,CYCS,DCD_logFC,0.411
+S2B_Four_Quadrant,110,APAF1,DCD_logFC,0.323
+S2B_Four_Quadrant,111,XIAP,DCD_logFC,0.45
+S2B_Four_Quadrant,112,BIRC5,DCD_logFC,0.226
+S2B_Four_Quadrant,113,IL1B,DCD_logFC,0.113
+S2B_Four_Quadrant,114,IL18,DCD_logFC,-0.082
+S2B_Four_Quadrant,115,IL1A,DCD_logFC,0.433
+S2B_Four_Quadrant,116,IL6,DCD_logFC,0.366
+S2B_Four_Quadrant,117,TNF,DCD_logFC,-0.455
+S2B_Four_Quadrant,118,CXCL8,DCD_logFC,-0.474
+S2B_Four_Quadrant,119,CCL2,DCD_logFC,-0.124
+S2B_Four_Quadrant,120,CCL5,DCD_logFC,0.311
+S2B_Four_Quadrant,121,CXCL10,DCD_logFC,0.487
+S2B_Four_Quadrant,122,LTA,DCD_logFC,-0.35
+S2B_Four_Quadrant,123,CSF2,DCD_logFC,0.094
+S2B_Four_Quadrant,124,IFNG,DCD_logFC,-0.119
+S2B_Four_Quadrant,125,NFKB1,DCD_logFC,0.47
+S2B_Four_Quadrant,126,RELA,DCD_logFC,0.342
+S2B_Four_Quadrant,127,NFKBIA,DCD_logFC,0.338
+S2B_Four_Quadrant,128,TLR4,DCD_logFC,-0.031
+S2B_Four_Quadrant,129,TLR2,DCD_logFC,-0.085
+S2B_Four_Quadrant,130,MYD88,DCD_logFC,-0.227
+S2B_Four_Quadrant,131,TRAF6,DCD_logFC,-0.444
+S2B_Four_Quadrant,132,IRAK1,DCD_logFC,0.365
+S2B_Four_Quadrant,133,HMGB1,DCD_logFC,0.313
+S2B_Four_Quadrant,134,S100A8,DCD_logFC,0.5
+S2B_Four_Quadrant,135,S100A9,DCD_logFC,0.497
+S2B_Four_Quadrant,136,HSP90AA1,DCD_logFC,0.055
+S2B_Four_Quadrant,137,CD86,DCD_logFC,0.269
+S2B_Four_Quadrant,138,STAT1,DCD_logFC,0.445
+S2B_Four_Quadrant,139,ITGAM,DCD_logFC,0.35
+S2B_Four_Quadrant,140,CD14,DCD_logFC,-0.253
+S2B_Four_Quadrant,141,FCGR3A,DCD_logFC,-0.049
+S2B_Four_Quadrant,142,LST1,DCD_logFC,-0.371
+S2B_Four_Quadrant,143,CLEC7A,DCD_logFC,0.454
+S2B_Four_Quadrant,144,CD68,DCD_logFC,0.106
+S2B_Four_Quadrant,145,LCP2,DCD_logFC,-0.271
+S2B_Four_Quadrant,146,PTPRC,DCD_logFC,0.172
+S2B_Four_Quadrant,147,MMP9,DCD_logFC,0.118
+S2B_Four_Quadrant,148,ELANE,DCD_logFC,-0.142
+S2B_Four_Quadrant,149,MPO,DCD_logFC,-0.386
+S2B_Four_Quadrant,150,PADI4,DCD_logFC,0.172
+S2B_Four_Quadrant,151,SELL,DCD_logFC,0.02
+S2B_Four_Quadrant,152,CXCR2,DCD_logFC,0.272
+S2B_Four_Quadrant,153,HMOX1,DCD_logFC,1.184
+S2B_Four_Quadrant,154,NQO1,DCD_logFC,1.749
+S2B_Four_Quadrant,155,GCLC,DCD_logFC,1.238
+S2B_Four_Quadrant,156,GCLM,DCD_logFC,1.254
+S2B_Four_Quadrant,157,SOD1,DCD_logFC,1.79
+S2B_Four_Quadrant,158,CAT,DCD_logFC,0.986
+S2B_Four_Quadrant,159,GPX1,DCD_logFC,0.528
+S2B_Four_Quadrant,160,TXN,DCD_logFC,0.349
+S2B_Four_Quadrant,161,PRDX1,DCD_logFC,1.584
+S2B_Four_Quadrant,162,TXNRD1,DCD_logFC,1.355
+S2B_Four_Quadrant,163,HSPA1A,DCD_logFC,1.497
+S2B_Four_Quadrant,164,HSPA5,DCD_logFC,0.662
+S2B_Four_Quadrant,165,HSPB1,DCD_logFC,0.532
+S2B_Four_Quadrant,166,HSP90AB1,DCD_logFC,0.325
+S2B_Four_Quadrant,167,DNAJB1,DCD_logFC,0.896
+S2B_Four_Quadrant,168,HSF1,DCD_logFC,1.303
+S2B_Four_Quadrant,169,HSPH1,DCD_logFC,0.967
+S2B_Four_Quadrant,170,AHSA1,DCD_logFC,1.044
+S2B_Four_Quadrant,171,MAPK1,DCD_logFC,1.837
+S2B_Four_Quadrant,172,MAPK8,DCD_logFC,0.892
+S2B_Four_Quadrant,173,MAPK14,DCD_logFC,1.174
+S2B_Four_Quadrant,174,DUSP1,DCD_logFC,1.632
+S2B_Four_Quadrant,175,JUN,DCD_logFC,0.974
+S2B_Four_Quadrant,176,FOS,DCD_logFC,1.358
+S2B_Four_Quadrant,177,ATF3,DCD_logFC,1.766
+S2B_Four_Quadrant,178,EGR1,DCD_logFC,1.914
+S2B_Four_Quadrant,179,MAP1LC3B,DCD_logFC,0.55
+S2B_Four_Quadrant,180,SQSTM1,DCD_logFC,1.875
+S2B_Four_Quadrant,181,BECN1,DCD_logFC,1.137
+S2B_Four_Quadrant,182,ATG5,DCD_logFC,0.739
+S2B_Four_Quadrant,183,ATG7,DCD_logFC,1.081
+S2B_Four_Quadrant,184,ATG12,DCD_logFC,1.966
+S2B_Four_Quadrant,185,LAMP1,DCD_logFC,1.137
+S2B_Four_Quadrant,186,CTSB,DCD_logFC,0.859
+S2B_Four_Quadrant,187,CDKN1A,DCD_logFC,1.377
+S2B_Four_Quadrant,188,GADD45A,DCD_logFC,0.708
+S2B_Four_Quadrant,189,MDM2,DCD_logFC,0.429
+S2B_Four_Quadrant,190,DDB2,DCD_logFC,0.519
+S2B_Four_Quadrant,191,XPC,DCD_logFC,0.518
+S2B_Four_Quadrant,192,RAD51,DCD_logFC,0.558
+S2B_Four_Quadrant,193,C3,DCD_logFC,0.536
+S2B_Four_Quadrant,194,C1QA,DCD_logFC,1.389
+S2B_Four_Quadrant,195,C1QB,DCD_logFC,0.609
+S2B_Four_Quadrant,196,SERPINE1,DCD_logFC,0.888
+S2B_Four_Quadrant,197,SELE,DCD_logFC,1.825
+S2B_Four_Quadrant,198,ICAM1,DCD_logFC,1.106
+S2B_Four_Quadrant,199,VCAM1,DCD_logFC,1.435
+S2B_Four_Quadrant,200,VWF,DCD_logFC,0.593
+S2B_Four_Quadrant,201,THBS1,DCD_logFC,0.627
+S2B_Four_Quadrant,202,EDN1,DCD_logFC,0.369
+S2B_Four_Quadrant,3,GPX4,DBD_logFC,-0.331
+S2B_Four_Quadrant,4,SLC7A11,DBD_logFC,-0.221
+S2B_Four_Quadrant,5,ACSL4,DBD_logFC,-0.323
+S2B_Four_Quadrant,6,FTH1,DBD_logFC,-0.411
+S2B_Four_Quadrant,7,FTL,DBD_logFC,-0.379
+S2B_Four_Quadrant,8,TFRC,DBD_logFC,-0.039
+S2B_Four_Quadrant,9,NCOA4,DBD_logFC,-0.294
+S2B_Four_Quadrant,10,SLC3A2,DBD_logFC,-0.136
+S2B_Four_Quadrant,11,NFE2L2,DBD_logFC,0.003
+S2B_Four_Quadrant,12,AIFM2,DBD_logFC,0.19
+S2B_Four_Quadrant,13,DHODH,DBD_logFC,-0.461
+S2B_Four_Quadrant,14,LPCAT3,DBD_logFC,0.299
+S2B_Four_Quadrant,15,RIPK1,DBD_logFC,0.128
+S2B_Four_Quadrant,16,RIPK3,DBD_logFC,-0.418
+S2B_Four_Quadrant,17,MLKL,DBD_logFC,0.374
+S2B_Four_Quadrant,18,ZBP1,DBD_logFC,0.421
+S2B_Four_Quadrant,19,TNFRSF1A,DBD_logFC,-0.439
+S2B_Four_Quadrant,20,TRADD,DBD_logFC,-0.223
+S2B_Four_Quadrant,21,FADD,DBD_logFC,0.306
+S2B_Four_Quadrant,22,CFLAR,DBD_logFC,0.248
+S2B_Four_Quadrant,23,HIF1A,DBD_logFC,-0.315
+S2B_Four_Quadrant,24,ARNT,DBD_logFC,-0.291
+S2B_Four_Quadrant,25,LDHA,DBD_logFC,-0.13
+S2B_Four_Quadrant,26,PKM,DBD_logFC,-0.015
+S2B_Four_Quadrant,27,HK2,DBD_logFC,0.118
+S2B_Four_Quadrant,28,PDK1,DBD_logFC,-0.131
+S2B_Four_Quadrant,29,SLC2A1,DBD_logFC,-0.037
+S2B_Four_Quadrant,30,PFKFB3,DBD_logFC,0.247
+S2B_Four_Quadrant,31,ENO1,DBD_logFC,-0.463
+S2B_Four_Quadrant,32,ALDOA,DBD_logFC,-0.248
+S2B_Four_Quadrant,33,GAPDH,DBD_logFC,0.213
+S2B_Four_Quadrant,34,PGK1,DBD_logFC,0.395
+S2B_Four_Quadrant,35,NDUFA1,DBD_logFC,0.012
+S2B_Four_Quadrant,36,NDUFB4,DBD_logFC,0.032
+S2B_Four_Quadrant,37,NDUFS1,DBD_logFC,-0.393
+S2B_Four_Quadrant,38,COX5B,DBD_logFC,-0.053
+S2B_Four_Quadrant,39,COX4I1,DBD_logFC,0.033
+S2B_Four_Quadrant,40,ATP5F1,DBD_logFC,-0.258
+S2B_Four_Quadrant,41,UQCRC2,DBD_logFC,-0.231
+S2B_Four_Quadrant,42,PPARA,DBD_logFC,-0.123
+S2B_Four_Quadrant,43,PPARGC1A,DBD_logFC,-0.48
+S2B_Four_Quadrant,44,TFAM,DBD_logFC,-0.178
+S2B_Four_Quadrant,45,CPT1A,DBD_logFC,-0.289
+S2B_Four_Quadrant,46,CPT2,DBD_logFC,-0.173
+S2B_Four_Quadrant,47,ACADVL,DBD_logFC,-0.38
+S2B_Four_Quadrant,48,SLC7A5,DBD_logFC,0.391
+S2B_Four_Quadrant,49,ABCB6,DBD_logFC,0.094
+S2B_Four_Quadrant,50,ABCG2,DBD_logFC,0.179
+S2B_Four_Quadrant,51,SREBF1,DBD_logFC,0.289
+S2B_Four_Quadrant,52,SREBF2,DBD_logFC,-0.002
+S2B_Four_Quadrant,53,DDIT3,DBD_logFC,-0.413
+S2B_Four_Quadrant,54,ATF4,DBD_logFC,0.037
+S2B_Four_Quadrant,55,FASN,DBD_logFC,0.087
+S2B_Four_Quadrant,56,SCD,DBD_logFC,0.245
+S2B_Four_Quadrant,57,ELOVL6,DBD_logFC,-0.068
+S2B_Four_Quadrant,58,PLA2G6,DBD_logFC,-0.372
+S2B_Four_Quadrant,59,SCARB1,DBD_logFC,-0.216
+S2B_Four_Quadrant,60,LPL,DBD_logFC,-0.137
+S2B_Four_Quadrant,61,MFN2,DBD_logFC,0.146
+S2B_Four_Quadrant,62,OPA1,DBD_logFC,0.071
+S2B_Four_Quadrant,63,DNM1L,DBD_logFC,-0.144
+S2B_Four_Quadrant,64,PINK1,DBD_logFC,0.487
+S2B_Four_Quadrant,65,PARK2,DBD_logFC,0.106
+S2B_Four_Quadrant,66,BNIP3,DBD_logFC,-0.263
+S2B_Four_Quadrant,67,GLS,DBD_logFC,-0.398
+S2B_Four_Quadrant,68,GLUD1,DBD_logFC,-0.347
+S2B_Four_Quadrant,69,GOT1,DBD_logFC,-0.254
+S2B_Four_Quadrant,70,GOT2,DBD_logFC,-0.339
+S2B_Four_Quadrant,71,MDH2,DBD_logFC,-0.313
+S2B_Four_Quadrant,72,IDH3A,DBD_logFC,-0.215
+S2B_Four_Quadrant,73,SUCLA2,DBD_logFC,-0.327
+S2B_Four_Quadrant,74,PDK4,DBD_logFC,0.397
+S2B_Four_Quadrant,75,P2RX7,DBD_logFC,-0.42
+S2B_Four_Quadrant,76,NT5E,DBD_logFC,0.025
+S2B_Four_Quadrant,77,ADORA2A,DBD_logFC,-0.09
+S2B_Four_Quadrant,78,SLC29A1,DBD_logFC,0.482
+S2B_Four_Quadrant,79,AK1,DBD_logFC,-0.388
+S2B_Four_Quadrant,80,NME1,DBD_logFC,-0.102
+S2B_Four_Quadrant,81,GUK1,DBD_logFC,0.469
+S2B_Four_Quadrant,82,POLR2A,DBD_logFC,0.366
+S2B_Four_Quadrant,83,NLRP3,DBD_logFC,2.543
+S2B_Four_Quadrant,84,NLRP1,DBD_logFC,1.145
+S2B_Four_Quadrant,85,AIM2,DBD_logFC,0.927
+S2B_Four_Quadrant,86,PYCARD,DBD_logFC,2.172
+S2B_Four_Quadrant,87,CASP1,DBD_logFC,2.823
+S2B_Four_Quadrant,88,CASP4,DBD_logFC,1.892
+S2B_Four_Quadrant,89,GSDMD,DBD_logFC,1.929
+S2B_Four_Quadrant,90,GSDME,DBD_logFC,1.2
+S2B_Four_Quadrant,91,MEFV,DBD_logFC,2.424
+S2B_Four_Quadrant,92,NEK7,DBD_logFC,0.968
+S2B_Four_Quadrant,93,NLRC4,DBD_logFC,1.309
+S2B_Four_Quadrant,94,SCAF11,DBD_logFC,1.564
+S2B_Four_Quadrant,95,BAX,DBD_logFC,1.769
+S2B_Four_Quadrant,96,BAK1,DBD_logFC,1.106
+S2B_Four_Quadrant,97,CASP3,DBD_logFC,0.787
+S2B_Four_Quadrant,98,CASP6,DBD_logFC,2.027
+S2B_Four_Quadrant,99,CASP7,DBD_logFC,1.222
+S2B_Four_Quadrant,100,CASP9,DBD_logFC,1.953
+S2B_Four_Quadrant,101,CASP8,DBD_logFC,0.886
+S2B_Four_Quadrant,102,BCL2,DBD_logFC,1.703
+S2B_Four_Quadrant,103,BCL2L1,DBD_logFC,1.831
+S2B_Four_Quadrant,104,MCL1,DBD_logFC,0.63
+S2B_Four_Quadrant,105,BID,DBD_logFC,1.342
+S2B_Four_Quadrant,106,BCL2L11,DBD_logFC,0.836
+S2B_Four_Quadrant,107,BBC3,DBD_logFC,0.658
+S2B_Four_Quadrant,108,PMAIP1,DBD_logFC,2.975
+S2B_Four_Quadrant,109,CYCS,DBD_logFC,1.306
+S2B_Four_Quadrant,110,APAF1,DBD_logFC,2.525
+S2B_Four_Quadrant,111,XIAP,DBD_logFC,1.137
+S2B_Four_Quadrant,112,BIRC5,DBD_logFC,2.204
+S2B_Four_Quadrant,113,IL1B,DBD_logFC,2.401
+S2B_Four_Quadrant,114,IL18,DBD_logFC,1.989
+S2B_Four_Quadrant,115,IL1A,DBD_logFC,1.679
+S2B_Four_Quadrant,116,IL6,DBD_logFC,1.53
+S2B_Four_Quadrant,117,TNF,DBD_logFC,1.372
+S2B_Four_Quadrant,118,CXCL8,DBD_logFC,2.824
+S2B_Four_Quadrant,119,CCL2,DBD_logFC,2.577
+S2B_Four_Quadrant,120,CCL5,DBD_logFC,2.913
+S2B_Four_Quadrant,121,CXCL10,DBD_logFC,0.811
+S2B_Four_Quadrant,122,LTA,DBD_logFC,2.327
+S2B_Four_Quadrant,123,CSF2,DBD_logFC,2.846
+S2B_Four_Quadrant,124,IFNG,DBD_logFC,0.953
+S2B_Four_Quadrant,125,NFKB1,DBD_logFC,0.666
+S2B_Four_Quadrant,126,RELA,DBD_logFC,2.353
+S2B_Four_Quadrant,127,NFKBIA,DBD_logFC,1.936
+S2B_Four_Quadrant,128,TLR4,DBD_logFC,2.605
+S2B_Four_Quadrant,129,TLR2,DBD_logFC,0.849
+S2B_Four_Quadrant,130,MYD88,DBD_logFC,2.488
+S2B_Four_Quadrant,131,TRAF6,DBD_logFC,1.004
+S2B_Four_Quadrant,132,IRAK1,DBD_logFC,0.909
+S2B_Four_Quadrant,133,HMGB1,DBD_logFC,0.911
+S2B_Four_Quadrant,134,S100A8,DBD_logFC,2.536
+S2B_Four_Quadrant,135,S100A9,DBD_logFC,2.163
+S2B_Four_Quadrant,136,HSP90AA1,DBD_logFC,1.808
+S2B_Four_Quadrant,137,CD86,DBD_logFC,1.397
+S2B_Four_Quadrant,138,STAT1,DBD_logFC,2.693
+S2B_Four_Quadrant,139,ITGAM,DBD_logFC,1.481
+S2B_Four_Quadrant,140,CD14,DBD_logFC,2.541
+S2B_Four_Quadrant,141,FCGR3A,DBD_logFC,1.598
+S2B_Four_Quadrant,142,LST1,DBD_logFC,1.442
+S2B_Four_Quadrant,143,CLEC7A,DBD_logFC,1.657
+S2B_Four_Quadrant,144,CD68,DBD_logFC,1.253
+S2B_Four_Quadrant,145,LCP2,DBD_logFC,2.369
+S2B_Four_Quadrant,146,PTPRC,DBD_logFC,1.757
+S2B_Four_Quadrant,147,MMP9,DBD_logFC,1.081
+S2B_Four_Quadrant,148,ELANE,DBD_logFC,2.749
+S2B_Four_Quadrant,149,MPO,DBD_logFC,1.46
+S2B_Four_Quadrant,150,PADI4,DBD_logFC,1.859
+S2B_Four_Quadrant,151,SELL,DBD_logFC,2.766
+S2B_Four_Quadrant,152,CXCR2,DBD_logFC,2.061
+S2B_Four_Quadrant,153,HMOX1,DBD_logFC,0.499
+S2B_Four_Quadrant,154,NQO1,DBD_logFC,1.898
+S2B_Four_Quadrant,155,GCLC,DBD_logFC,1.367
+S2B_Four_Quadrant,156,GCLM,DBD_logFC,0.869
+S2B_Four_Quadrant,157,SOD1,DBD_logFC,0.537
+S2B_Four_Quadrant,158,CAT,DBD_logFC,1.65
+S2B_Four_Quadrant,159,GPX1,DBD_logFC,1.354
+S2B_Four_Quadrant,160,TXN,DBD_logFC,1.207
+S2B_Four_Quadrant,161,PRDX1,DBD_logFC,1.82
+S2B_Four_Quadrant,162,TXNRD1,DBD_logFC,1.641
+S2B_Four_Quadrant,163,HSPA1A,DBD_logFC,0.558
+S2B_Four_Quadrant,164,HSPA5,DBD_logFC,0.83
+S2B_Four_Quadrant,165,HSPB1,DBD_logFC,0.722
+S2B_Four_Quadrant,166,HSP90AB1,DBD_logFC,1.565
+S2B_Four_Quadrant,167,DNAJB1,DBD_logFC,0.357
+S2B_Four_Quadrant,168,HSF1,DBD_logFC,1.269
+S2B_Four_Quadrant,169,HSPH1,DBD_logFC,1.596
+S2B_Four_Quadrant,170,AHSA1,DBD_logFC,1.791
+S2B_Four_Quadrant,171,MAPK1,DBD_logFC,0.882
+S2B_Four_Quadrant,172,MAPK8,DBD_logFC,1.696
+S2B_Four_Quadrant,173,MAPK14,DBD_logFC,0.488
+S2B_Four_Quadrant,174,DUSP1,DBD_logFC,1.739
+S2B_Four_Quadrant,175,JUN,DBD_logFC,0.517
+S2B_Four_Quadrant,176,FOS,DBD_logFC,0.975
+S2B_Four_Quadrant,177,ATF3,DBD_logFC,1.655
+S2B_Four_Quadrant,178,EGR1,DBD_logFC,0.555
+S2B_Four_Quadrant,179,MAP1LC3B,DBD_logFC,0.69
+S2B_Four_Quadrant,180,SQSTM1,DBD_logFC,1.528
+S2B_Four_Quadrant,181,BECN1,DBD_logFC,1.524
+S2B_Four_Quadrant,182,ATG5,DBD_logFC,1.39
+S2B_Four_Quadrant,183,ATG7,DBD_logFC,1.48
+S2B_Four_Quadrant,184,ATG12,DBD_logFC,1.223
+S2B_Four_Quadrant,185,LAMP1,DBD_logFC,0.728
+S2B_Four_Quadrant,186,CTSB,DBD_logFC,0.888
+S2B_Four_Quadrant,187,CDKN1A,DBD_logFC,0.609
+S2B_Four_Quadrant,188,GADD45A,DBD_logFC,1.844
+S2B_Four_Quadrant,189,MDM2,DBD_logFC,1.292
+S2B_Four_Quadrant,190,DDB2,DBD_logFC,0.981
+S2B_Four_Quadrant,191,XPC,DBD_logFC,1.085
+S2B_Four_Quadrant,192,RAD51,DBD_logFC,1.91
+S2B_Four_Quadrant,193,C3,DBD_logFC,0.561
+S2B_Four_Quadrant,194,C1QA,DBD_logFC,1.297
+S2B_Four_Quadrant,195,C1QB,DBD_logFC,1.16
+S2B_Four_Quadrant,196,SERPINE1,DBD_logFC,1.339
+S2B_Four_Quadrant,197,SELE,DBD_logFC,0.331
+S2B_Four_Quadrant,198,ICAM1,DBD_logFC,1.783
+S2B_Four_Quadrant,199,VCAM1,DBD_logFC,1.885
+S2B_Four_Quadrant,200,VWF,DBD_logFC,1.261
+S2B_Four_Quadrant,201,THBS1,DBD_logFC,1.484
+S2B_Four_Quadrant,202,EDN1,DBD_logFC,1.868
+S3C_ssGSEA_Scores,3,Oxidative_phosphorylation DCD_Pre,SD,0.171
+S3C_ssGSEA_Scores,4,Oxidative_phosphorylation DCD_Post,SD,0.115
+S3C_ssGSEA_Scores,5,Oxidative_phosphorylation DBD_Pre,SD,0.158
+S3C_ssGSEA_Scores,6,Oxidative_phosphorylation DBD_Post,SD,0.161
+S3C_ssGSEA_Scores,7,Glycolysis DCD_Pre,SD,0.142
+S3C_ssGSEA_Scores,8,Glycolysis DCD_Post,SD,0.174
+S3C_ssGSEA_Scores,9,Glycolysis DBD_Pre,SD,0.193
+S3C_ssGSEA_Scores,10,Glycolysis DBD_Post,SD,0.193
+S3C_ssGSEA_Scores,11,Fatty_acid_oxidation DCD_Pre,SD,0.145
+S3C_ssGSEA_Scores,12,Fatty_acid_oxidation DCD_Post,SD,0.111
+S3C_ssGSEA_Scores,13,Fatty_acid_oxidation DBD_Pre,SD,0.198
+S3C_ssGSEA_Scores,14,Fatty_acid_oxidation DBD_Post,SD,0.184
+S3C_ssGSEA_Scores,15,Pentose_phosphate DCD_Pre,SD,0.112
+S3C_ssGSEA_Scores,16,Pentose_phosphate DCD_Post,SD,0.192
+S3C_ssGSEA_Scores,17,Pentose_phosphate DBD_Pre,SD,0.187
+S3C_ssGSEA_Scores,18,Pentose_phosphate DBD_Post,SD,0.152
+S4A_PCD_Scores,3,Apoptosis DCD_Pre,SD,0.109
+S4A_PCD_Scores,4,Apoptosis DCD_Post,SD,0.09
+S4A_PCD_Scores,5,Apoptosis DBD_Pre,SD,0.055
+S4A_PCD_Scores,6,Apoptosis DBD_Post,SD,0.084
+S4A_PCD_Scores,7,Necroptosis DCD_Pre,SD,0.13
+S4A_PCD_Scores,8,Necroptosis DCD_Post,SD,0.05
+S4A_PCD_Scores,9,Necroptosis DBD_Pre,SD,0.083
+S4A_PCD_Scores,10,Necroptosis DBD_Post,SD,0.09
+S4A_PCD_Scores,11,Pyroptosis DCD_Pre,SD,0.104
+S4A_PCD_Scores,12,Pyroptosis DCD_Post,SD,0.142
+S4A_PCD_Scores,13,Pyroptosis DBD_Pre,SD,0.085
+S4A_PCD_Scores,14,Pyroptosis DBD_Post,SD,0.085
+S4A_PCD_Scores,15,Ferroptosis DCD_Pre,SD,0.124
+S4A_PCD_Scores,16,Ferroptosis DCD_Post,SD,0.095
+S4A_PCD_Scores,17,Ferroptosis DBD_Pre,SD,0.072
+S4A_PCD_Scores,18,Ferroptosis DBD_Post,SD,0.095
+S4A_PCD_Scores,19,Cuproptosis DCD_Pre,SD,0.064
+S4A_PCD_Scores,20,Cuproptosis DCD_Post,SD,0.068
+S4A_PCD_Scores,21,Cuproptosis DBD_Pre,SD,0.1
+S4A_PCD_Scores,22,Cuproptosis DBD_Post,SD,0.092
+S4A_PCD_Scores,23,Autophagy DCD_Pre,SD,0.141
+S4A_PCD_Scores,24,Autophagy DCD_Post,SD,0.086
+S4A_PCD_Scores,25,Autophagy DBD_Pre,SD,0.108
+S4A_PCD_Scores,26,Autophagy DBD_Post,SD,0.113
+S4B_PCD_Key_Genes,3,Necroptosis RIPK1,DCD_Post_logFC,0.526
+S4B_PCD_Key_Genes,4,Necroptosis RIPK3,DCD_Post_logFC,2.422
+S4B_PCD_Key_Genes,5,Necroptosis MLKL,DCD_Post_logFC,0.671
+S4B_PCD_Key_Genes,6,Ferroptosis GPX4,DCD_Post_logFC,1.691
+S4B_PCD_Key_Genes,7,Ferroptosis SLC7A11,DCD_Post_logFC,0.92
+S4B_PCD_Key_Genes,8,Ferroptosis ACSL4,DCD_Post_logFC,0.881
+S4B_PCD_Key_Genes,9,Pyroptosis NLRP3,DCD_Post_logFC,1.63
+S4B_PCD_Key_Genes,10,Pyroptosis GSDMD,DCD_Post_logFC,1.407
+S4B_PCD_Key_Genes,11,Pyroptosis CASP1,DCD_Post_logFC,1.302
+S4B_PCD_Key_Genes,12,Apoptosis BAX,DCD_Post_logFC,0.864
+S4B_PCD_Key_Genes,13,Apoptosis BCL2,DCD_Post_logFC,1.247
+S4B_PCD_Key_Genes,14,Apoptosis CASP3,DCD_Post_logFC,1.317
+S4B_PCD_Key_Genes,3,Necroptosis RIPK1,DBD_Post_logFC,1.428
+S4B_PCD_Key_Genes,4,Necroptosis RIPK3,DBD_Post_logFC,0.553
+S4B_PCD_Key_Genes,5,Necroptosis MLKL,DBD_Post_logFC,1.995
+S4B_PCD_Key_Genes,6,Ferroptosis GPX4,DBD_Post_logFC,0.414
+S4B_PCD_Key_Genes,7,Ferroptosis SLC7A11,DBD_Post_logFC,1.827
+S4B_PCD_Key_Genes,8,Ferroptosis ACSL4,DBD_Post_logFC,0.362
+S4B_PCD_Key_Genes,9,Pyroptosis NLRP3,DBD_Post_logFC,0.412
+S4B_PCD_Key_Genes,10,Pyroptosis GSDMD,DBD_Post_logFC,1.191
+S4B_PCD_Key_Genes,11,Pyroptosis CASP1,DBD_Post_logFC,1.251
+S4B_PCD_Key_Genes,12,Apoptosis BAX,DBD_Post_logFC,1.765
+S4B_PCD_Key_Genes,13,Apoptosis BCL2,DBD_Post_logFC,0.76
+S4B_PCD_Key_Genes,14,Apoptosis CASP3,DBD_Post_logFC,0.343
+S4B_PCD_Key_Genes,3,Necroptosis RIPK1,Interaction_FDR,0.00794
+S4B_PCD_Key_Genes,4,Necroptosis RIPK3,Interaction_FDR,0.01717
+S4B_PCD_Key_Genes,5,Necroptosis MLKL,Interaction_FDR,0.02059
+S4B_PCD_Key_Genes,6,Ferroptosis GPX4,Interaction_FDR,0.03025
+S4B_PCD_Key_Genes,7,Ferroptosis SLC7A11,Interaction_FDR,0.009
+S4B_PCD_Key_Genes,8,Ferroptosis ACSL4,Interaction_FDR,0.01941
+S4B_PCD_Key_Genes,9,Pyroptosis NLRP3,Interaction_FDR,0.03125
+S4B_PCD_Key_Genes,10,Pyroptosis GSDMD,Interaction_FDR,0.01819
+S4B_PCD_Key_Genes,11,Pyroptosis CASP1,Interaction_FDR,0.00705
+S4B_PCD_Key_Genes,12,Apoptosis BAX,Interaction_FDR,0.0379
+S4B_PCD_Key_Genes,13,Apoptosis BCL2,Interaction_FDR,0.02612
+S4B_PCD_Key_Genes,14,Apoptosis CASP3,Interaction_FDR,0.00709
+S5_CIBERSORTx,3,Neutrophils DCD_Pre,Proportion,0.0744
+S5_CIBERSORTx,4,Neutrophils DCD_Post,Proportion,0.1624
+S5_CIBERSORTx,5,Neutrophils DBD_Pre,Proportion,0.0308
+S5_CIBERSORTx,6,Neutrophils DBD_Post,Proportion,0.0618
+S5_CIBERSORTx,7,M1_Macrophages DCD_Pre,Proportion,0.082
+S5_CIBERSORTx,8,M1_Macrophages DCD_Post,Proportion,0.0887
+S5_CIBERSORTx,9,M1_Macrophages DBD_Pre,Proportion,0.0189
+S5_CIBERSORTx,10,M1_Macrophages DBD_Post,Proportion,0.195
+S5_CIBERSORTx,11,M2_Macrophages DCD_Pre,Proportion,0.0847
+S5_CIBERSORTx,12,M2_Macrophages DCD_Post,Proportion,0.1501
+S5_CIBERSORTx,13,M2_Macrophages DBD_Pre,Proportion,0.0364
+S5_CIBERSORTx,14,M2_Macrophages DBD_Post,Proportion,-0.0088
+S5_CIBERSORTx,15,CD8_T_cells DCD_Pre,Proportion,0.0287
+S5_CIBERSORTx,16,CD8_T_cells DCD_Post,Proportion,0.0563
+S5_CIBERSORTx,17,CD8_T_cells DBD_Pre,Proportion,0.0479
+S5_CIBERSORTx,18,CD8_T_cells DBD_Post,Proportion,0.1436
+S5_CIBERSORTx,19,CD4_memory_T DCD_Pre,Proportion,0.0333
+S5_CIBERSORTx,20,CD4_memory_T DCD_Post,Proportion,0.0831
+S5_CIBERSORTx,21,CD4_memory_T DBD_Pre,Proportion,0.0662
+S5_CIBERSORTx,22,CD4_memory_T DBD_Post,Proportion,0.0997
+S5_CIBERSORTx,23,Tregs DCD_Pre,Proportion,0.0365
+S5_CIBERSORTx,24,Tregs DCD_Post,Proportion,0.0887
+S5_CIBERSORTx,25,Tregs DBD_Pre,Proportion,0.0882
+S5_CIBERSORTx,26,Tregs DBD_Post,Proportion,0.1105
+S5_CIBERSORTx,27,Plasma_cells DCD_Pre,Proportion,0.0483
+S5_CIBERSORTx,28,Plasma_cells DCD_Post,Proportion,0.0442
+S5_CIBERSORTx,29,Plasma_cells DBD_Pre,Proportion,0.067
+S5_CIBERSORTx,30,Plasma_cells DBD_Post,Proportion,0.1025
+S5_CIBERSORTx,31,B_cells_naive DCD_Pre,Proportion,0.0986
+S5_CIBERSORTx,32,B_cells_naive DCD_Post,Proportion,0.0255
+S5_CIBERSORTx,33,B_cells_naive DBD_Pre,Proportion,0.0117
+S5_CIBERSORTx,34,B_cells_naive DBD_Post,Proportion,0.0406
+S5_CIBERSORTx,35,NK_cells DCD_Pre,Proportion,0.0347
+S5_CIBERSORTx,36,NK_cells DCD_Post,Proportion,0.0886
+S5_CIBERSORTx,37,NK_cells DBD_Pre,Proportion,0.0286
+S5_CIBERSORTx,38,NK_cells DBD_Post,Proportion,0.0523
+S5_CIBERSORTx,39,Monocytes DCD_Pre,Proportion,0.0887
+S5_CIBERSORTx,40,Monocytes DCD_Post,Proportion,0.114
+S5_CIBERSORTx,41,Monocytes DBD_Pre,Proportion,0.0258
+S5_CIBERSORTx,42,Monocytes DBD_Post,Proportion,0.0877
+S5_CIBERSORTx,43,DC_resting DCD_Pre,Proportion,0.0567
+S5_CIBERSORTx,44,DC_resting DCD_Post,Proportion,0.035
+S5_CIBERSORTx,45,DC_resting DBD_Pre,Proportion,0.0175
+S5_CIBERSORTx,46,DC_resting DBD_Post,Proportion,0.0521
+S5_CIBERSORTx,47,DC_activated DCD_Pre,Proportion,0.036
+S5_CIBERSORTx,48,DC_activated DCD_Post,Proportion,0.0947
+S5_CIBERSORTx,49,DC_activated DBD_Pre,Proportion,0.061
+S5_CIBERSORTx,50,DC_activated DBD_Post,Proportion,0.0997
+S5_CIBERSORTx,51,Mast_cells DCD_Pre,Proportion,0.0759
+S5_CIBERSORTx,52,Mast_cells DCD_Post,Proportion,0.0228
+S5_CIBERSORTx,53,Mast_cells DBD_Pre,Proportion,0.0636
+S5_CIBERSORTx,54,Mast_cells DBD_Post,Proportion,0.0647
+S5_CIBERSORTx,55,Eosinophils DCD_Pre,Proportion,0.0401
+S5_CIBERSORTx,56,Eosinophils DCD_Post,Proportion,0.0196
+S5_CIBERSORTx,57,Eosinophils DBD_Pre,Proportion,0.0755
+S5_CIBERSORTx,58,Eosinophils DBD_Post,Proportion,0.082
+S5_CIBERSORTx,59,T_helper DCD_Pre,Proportion,0.0322
+S5_CIBERSORTx,60,T_helper DCD_Post,Proportion,0.0919
+S5_CIBERSORTx,61,T_helper DBD_Pre,Proportion,0.0345
+S5_CIBERSORTx,62,T_helper DBD_Post,Proportion,0.0725
+S5_CIBERSORTx,3,Neutrophils DCD_Pre,SD,0.0232
+S5_CIBERSORTx,4,Neutrophils DCD_Post,SD,0.0144
+S5_CIBERSORTx,5,Neutrophils DBD_Pre,SD,0.0234
+S5_CIBERSORTx,6,Neutrophils DBD_Post,SD,0.0121
+S5_CIBERSORTx,7,M1_Macrophages DCD_Pre,SD,0.0136
+S5_CIBERSORTx,8,M1_Macrophages DCD_Post,SD,0.0148
+S5_CIBERSORTx,9,M1_Macrophages DBD_Pre,SD,0.0149
+S5_CIBERSORTx,10,M1_Macrophages DBD_Post,SD,0.0271
+S5_CIBERSORTx,11,M2_Macrophages DCD_Pre,SD,0.0179
+S5_CIBERSORTx,12,M2_Macrophages DCD_Post,SD,0.0141
+S5_CIBERSORTx,13,M2_Macrophages DBD_Pre,SD,0.0279
+S5_CIBERSORTx,14,M2_Macrophages DBD_Post,SD,0.0117
+S5_CIBERSORTx,15,CD8_T_cells DCD_Pre,SD,0.0105
+S5_CIBERSORTx,16,CD8_T_cells DCD_Post,SD,0.0217
+S5_CIBERSORTx,17,CD8_T_cells DBD_Pre,SD,0.0279
+S5_CIBERSORTx,18,CD8_T_cells DBD_Post,SD,0.0168
+S5_CIBERSORTx,19,CD4_memory_T DCD_Pre,SD,0.0176
+S5_CIBERSORTx,20,CD4_memory_T DCD_Post,SD,0.0154
+S5_CIBERSORTx,21,CD4_memory_T DBD_Pre,SD,0.0182
+S5_CIBERSORTx,22,CD4_memory_T DBD_Post,SD,0.0187
+S5_CIBERSORTx,23,Tregs DCD_Pre,SD,0.029
+S5_CIBERSORTx,24,Tregs DCD_Post,SD,0.0128
+S5_CIBERSORTx,25,Tregs DBD_Pre,SD,0.0197
+S5_CIBERSORTx,26,Tregs DBD_Post,SD,0.026
+S5_CIBERSORTx,27,Plasma_cells DCD_Pre,SD,0.0104
+S5_CIBERSORTx,28,Plasma_cells DCD_Post,SD,0.0208
+S5_CIBERSORTx,29,Plasma_cells DBD_Pre,SD,0.0152
+S5_CIBERSORTx,30,Plasma_cells DBD_Post,SD,0.0267
+S5_CIBERSORTx,31,B_cells_naive DCD_Pre,SD,0.0205
+S5_CIBERSORTx,32,B_cells_naive DCD_Post,SD,0.0154
+S5_CIBERSORTx,33,B_cells_naive DBD_Pre,SD,0.0283
+S5_CIBERSORTx,34,B_cells_naive DBD_Post,SD,0.0215
+S5_CIBERSORTx,35,NK_cells DCD_Pre,SD,0.0211
+S5_CIBERSORTx,36,NK_cells DCD_Post,SD,0.0266
+S5_CIBERSORTx,37,NK_cells DBD_Pre,SD,0.0102
+S5_CIBERSORTx,38,NK_cells DBD_Post,SD,0.028
+S5_CIBERSORTx,39,Monocytes DCD_Pre,SD,0.0219
+S5_CIBERSORTx,40,Monocytes DCD_Post,SD,0.0233
+S5_CIBERSORTx,41,Monocytes DBD_Pre,SD,0.0283
+S5_CIBERSORTx,42,Monocytes DBD_Post,SD,0.0177
+S5_CIBERSORTx,43,DC_resting DCD_Pre,SD,0.0109
+S5_CIBERSORTx,44,DC_resting DCD_Post,SD,0.0248
+S5_CIBERSORTx,45,DC_resting DBD_Pre,SD,0.0221
+S5_CIBERSORTx,46,DC_resting DBD_Post,SD,0.0178
+S5_CIBERSORTx,47,DC_activated DCD_Pre,SD,0.0171
+S5_CIBERSORTx,48,DC_activated DCD_Post,SD,0.0159
+S5_CIBERSORTx,49,DC_activated DBD_Pre,SD,0.0195
+S5_CIBERSORTx,50,DC_activated DBD_Post,SD,0.0287
+S5_CIBERSORTx,51,Mast_cells DCD_Pre,SD,0.0143
+S5_CIBERSORTx,52,Mast_cells DCD_Post,SD,0.0152
+S5_CIBERSORTx,53,Mast_cells DBD_Pre,SD,0.011
+S5_CIBERSORTx,54,Mast_cells DBD_Post,SD,0.0219
+S5_CIBERSORTx,55,Eosinophils DCD_Pre,SD,0.0254
+S5_CIBERSORTx,56,Eosinophils DCD_Post,SD,0.0115
+S5_CIBERSORTx,57,Eosinophils DBD_Pre,SD,0.0199
+S5_CIBERSORTx,58,Eosinophils DBD_Post,SD,0.0187
+S5_CIBERSORTx,59,T_helper DCD_Pre,SD,0.0264
+S5_CIBERSORTx,60,T_helper DCD_Post,SD,0.0239
+S5_CIBERSORTx,61,T_helper DBD_Pre,SD,0.0218
+S5_CIBERSORTx,62,T_helper DBD_Post,SD,0.0118
+S6A_WGCNA_Modules,3,M1_DCDCyan donor_type,Correlation,0.65
+S6A_WGCNA_Modules,4,M1_DCDCyan time_point,Correlation,-0.436
+S6A_WGCNA_Modules,5,M1_DCDCyan interaction,Correlation,0.54
+S6A_WGCNA_Modules,6,M1_DCDCyan neutrophils,Correlation,-0.065
+S6A_WGCNA_Modules,7,M1_DCDCyan M1_macro,Correlation,-0.378
+S6A_WGCNA_Modules,8,M1_DCDCyan M2_macro,Correlation,0.05
+S6A_WGCNA_Modules,9,M1_DCDCyan OXPHOS,Correlation,-0.55
+S6A_WGCNA_Modules,10,M1_DCDCyan glycolysis,Correlation,0.279
+S6A_WGCNA_Modules,11,M1_DCDCyan ferroptosis,Correlation,0.368
+S6A_WGCNA_Modules,12,M1_DCDCyan pyroptosis,Correlation,0.191
+S6A_WGCNA_Modules,13,M2_DCDBrown donor_type,Correlation,0.231
+S6A_WGCNA_Modules,14,M2_DCDBrown time_point,Correlation,0.419
+S6A_WGCNA_Modules,15,M2_DCDBrown interaction,Correlation,0.6
+S6A_WGCNA_Modules,16,M2_DCDBrown neutrophils,Correlation,-0.013
+S6A_WGCNA_Modules,17,M2_DCDBrown M1_macro,Correlation,-0.335
+S6A_WGCNA_Modules,18,M2_DCDBrown M2_macro,Correlation,0.585
+S6A_WGCNA_Modules,19,M2_DCDBrown OXPHOS,Correlation,0.533
+S6A_WGCNA_Modules,20,M2_DCDBrown glycolysis,Correlation,-0.553
+S6A_WGCNA_Modules,21,M2_DCDBrown ferroptosis,Correlation,0.58
+S6A_WGCNA_Modules,22,M2_DCDBrown pyroptosis,Correlation,0.51
+S6A_WGCNA_Modules,23,M3_DBDGreen donor_type,Correlation,-0.62
+S6A_WGCNA_Modules,24,M3_DBDGreen time_point,Correlation,0.082
+S6A_WGCNA_Modules,25,M3_DBDGreen interaction,Correlation,0.499
+S6A_WGCNA_Modules,26,M3_DBDGreen neutrophils,Correlation,-0.559
+S6A_WGCNA_Modules,27,M3_DBDGreen M1_macro,Correlation,0.6
+S6A_WGCNA_Modules,28,M3_DBDGreen M2_macro,Correlation,-0.243
+S6A_WGCNA_Modules,29,M3_DBDGreen OXPHOS,Correlation,0.509
+S6A_WGCNA_Modules,30,M3_DBDGreen glycolysis,Correlation,0.565
+S6A_WGCNA_Modules,31,M3_DBDGreen ferroptosis,Correlation,0.533
+S6A_WGCNA_Modules,32,M3_DBDGreen pyroptosis,Correlation,-0.031
+S6A_WGCNA_Modules,33,M4_DBDRed donor_type,Correlation,0.434
+S6A_WGCNA_Modules,34,M4_DBDRed time_point,Correlation,0.413
+S6A_WGCNA_Modules,35,M4_DBDRed interaction,Correlation,-0.217
+S6A_WGCNA_Modules,36,M4_DBDRed neutrophils,Correlation,0.58
+S6A_WGCNA_Modules,37,M4_DBDRed M1_macro,Correlation,-0.556
+S6A_WGCNA_Modules,38,M4_DBDRed M2_macro,Correlation,0.116
+S6A_WGCNA_Modules,39,M4_DBDRed OXPHOS,Correlation,-0.324
+S6A_WGCNA_Modules,40,M4_DBDRed glycolysis,Correlation,-0.455
+S6A_WGCNA_Modules,41,M4_DBDRed ferroptosis,Correlation,-0.508
+S6A_WGCNA_Modules,42,M4_DBDRed pyroptosis,Correlation,0.55
+S6A_WGCNA_Modules,43,M5_SharedTurquoise donor_type,Correlation,-0.192
+S6A_WGCNA_Modules,44,M5_SharedTurquoise time_point,Correlation,0.27
+S6A_WGCNA_Modules,45,M5_SharedTurquoise interaction,Correlation,-0.522
+S6A_WGCNA_Modules,46,M5_SharedTurquoise neutrophils,Correlation,-0.222
+S6A_WGCNA_Modules,47,M5_SharedTurquoise M1_macro,Correlation,0.047
+S6A_WGCNA_Modules,48,M5_SharedTurquoise M2_macro,Correlation,0.349
+S6A_WGCNA_Modules,49,M5_SharedTurquoise OXPHOS,Correlation,-0.217
+S6A_WGCNA_Modules,50,M5_SharedTurquoise glycolysis,Correlation,0.151
+S6A_WGCNA_Modules,51,M5_SharedTurquoise ferroptosis,Correlation,0.463
+S6A_WGCNA_Modules,52,M5_SharedTurquoise pyroptosis,Correlation,0.139
+S6A_WGCNA_Modules,53,M6_SharedBlue donor_type,Correlation,-0.32
+S6A_WGCNA_Modules,54,M6_SharedBlue time_point,Correlation,-0.571
+S6A_WGCNA_Modules,55,M6_SharedBlue interaction,Correlation,0.444
+S6A_WGCNA_Modules,56,M6_SharedBlue neutrophils,Correlation,-0.574
+S6A_WGCNA_Modules,57,M6_SharedBlue M1_macro,Correlation,0.45
+S6A_WGCNA_Modules,58,M6_SharedBlue M2_macro,Correlation,0.035
+S6A_WGCNA_Modules,59,M6_SharedBlue OXPHOS,Correlation,0.527
+S6A_WGCNA_Modules,60,M6_SharedBlue glycolysis,Correlation,0.359
+S6A_WGCNA_Modules,61,M6_SharedBlue ferroptosis,Correlation,0.598
+S6A_WGCNA_Modules,62,M6_SharedBlue pyroptosis,Correlation,-0.179
+S6A_WGCNA_Modules,63,M7_MetabolicYellow donor_type,Correlation,0.321
+S6A_WGCNA_Modules,64,M7_MetabolicYellow time_point,Correlation,-0.118
+S6A_WGCNA_Modules,65,M7_MetabolicYellow interaction,Correlation,-0.024
+S6A_WGCNA_Modules,66,M7_MetabolicYellow neutrophils,Correlation,0.153
+S6A_WGCNA_Modules,67,M7_MetabolicYellow M1_macro,Correlation,0.448
+S6A_WGCNA_Modules,68,M7_MetabolicYellow M2_macro,Correlation,0.581
+S6A_WGCNA_Modules,69,M7_MetabolicYellow OXPHOS,Correlation,-0.6
+S6A_WGCNA_Modules,70,M7_MetabolicYellow glycolysis,Correlation,0.52
+S6A_WGCNA_Modules,71,M7_MetabolicYellow ferroptosis,Correlation,-0.094
+S6A_WGCNA_Modules,72,M7_MetabolicYellow pyroptosis,Correlation,0.285
+S6A_WGCNA_Modules,73,M8_ImmunePink donor_type,Correlation,-0.313
+S6A_WGCNA_Modules,74,M8_ImmunePink time_point,Correlation,-0.467
+S6A_WGCNA_Modules,75,M8_ImmunePink interaction,Correlation,-0.174
+S6A_WGCNA_Modules,76,M8_ImmunePink neutrophils,Correlation,-0.255
+S6A_WGCNA_Modules,77,M8_ImmunePink M1_macro,Correlation,0.55
+S6A_WGCNA_Modules,78,M8_ImmunePink M2_macro,Correlation,-0.5
+S6A_WGCNA_Modules,79,M8_ImmunePink OXPHOS,Correlation,-0.549
+S6A_WGCNA_Modules,80,M8_ImmunePink glycolysis,Correlation,-0.579
+S6A_WGCNA_Modules,81,M8_ImmunePink ferroptosis,Correlation,0.585
+S6A_WGCNA_Modules,82,M8_ImmunePink pyroptosis,Correlation,-0.087
+S6A_WGCNA_Modules,3,M1_DCDCyan donor_type,P_value,0.01983
+S6A_WGCNA_Modules,4,M1_DCDCyan time_point,P_value,0.0343
+S6A_WGCNA_Modules,5,M1_DCDCyan interaction,P_value,0.01169
+S6A_WGCNA_Modules,6,M1_DCDCyan neutrophils,P_value,0.04755
+S6A_WGCNA_Modules,7,M1_DCDCyan M1_macro,P_value,0.03953
+S6A_WGCNA_Modules,8,M1_DCDCyan M2_macro,P_value,0.00538
+S6A_WGCNA_Modules,9,M1_DCDCyan OXPHOS,P_value,0.02146
+S6A_WGCNA_Modules,10,M1_DCDCyan glycolysis,P_value,0.04408
+S6A_WGCNA_Modules,11,M1_DCDCyan ferroptosis,P_value,0.04729
+S6A_WGCNA_Modules,12,M1_DCDCyan pyroptosis,P_value,0.0239
+S6A_WGCNA_Modules,13,M2_DCDBrown donor_type,P_value,0.03106
+S6A_WGCNA_Modules,14,M2_DCDBrown time_point,P_value,0.00918
+S6A_WGCNA_Modules,15,M2_DCDBrown interaction,P_value,0.04957
+S6A_WGCNA_Modules,16,M2_DCDBrown neutrophils,P_value,0.01235
+S6A_WGCNA_Modules,17,M2_DCDBrown M1_macro,P_value,0.04719
+S6A_WGCNA_Modules,18,M2_DCDBrown M2_macro,P_value,0.03283
+S6A_WGCNA_Modules,19,M2_DCDBrown OXPHOS,P_value,0.03078
+S6A_WGCNA_Modules,20,M2_DCDBrown glycolysis,P_value,0.02612
+S6A_WGCNA_Modules,21,M2_DCDBrown ferroptosis,P_value,0.0123
+S6A_WGCNA_Modules,22,M2_DCDBrown pyroptosis,P_value,0.00965
+S6A_WGCNA_Modules,23,M3_DBDGreen donor_type,P_value,0.0118
+S6A_WGCNA_Modules,24,M3_DBDGreen time_point,P_value,0.01014
+S6A_WGCNA_Modules,25,M3_DBDGreen interaction,P_value,0.0392
+S6A_WGCNA_Modules,26,M3_DBDGreen neutrophils,P_value,0.01816
+S6A_WGCNA_Modules,27,M3_DBDGreen M1_macro,P_value,0.00383
+S6A_WGCNA_Modules,28,M3_DBDGreen M2_macro,P_value,0.04849
+S6A_WGCNA_Modules,29,M3_DBDGreen OXPHOS,P_value,0.04431
+S6A_WGCNA_Modules,30,M3_DBDGreen glycolysis,P_value,0.04646
+S6A_WGCNA_Modules,31,M3_DBDGreen ferroptosis,P_value,0.04975
+S6A_WGCNA_Modules,32,M3_DBDGreen pyroptosis,P_value,0.00952
+S6A_WGCNA_Modules,33,M4_DBDRed donor_type,P_value,0.02042
+S6A_WGCNA_Modules,34,M4_DBDRed time_point,P_value,0.03815
+S6A_WGCNA_Modules,35,M4_DBDRed interaction,P_value,0.03511
+S6A_WGCNA_Modules,36,M4_DBDRed neutrophils,P_value,0.00854
+S6A_WGCNA_Modules,37,M4_DBDRed M1_macro,P_value,0.04098
+S6A_WGCNA_Modules,38,M4_DBDRed M2_macro,P_value,0.012
+S6A_WGCNA_Modules,39,M4_DBDRed OXPHOS,P_value,0.01197
+S6A_WGCNA_Modules,40,M4_DBDRed glycolysis,P_value,0.02731
+S6A_WGCNA_Modules,41,M4_DBDRed ferroptosis,P_value,0.03005
+S6A_WGCNA_Modules,42,M4_DBDRed pyroptosis,P_value,0.02942
+S6A_WGCNA_Modules,43,M5_SharedTurquoise donor_type,P_value,0.00548
+S6A_WGCNA_Modules,44,M5_SharedTurquoise time_point,P_value,0.044
+S6A_WGCNA_Modules,45,M5_SharedTurquoise interaction,P_value,0.01401
+S6A_WGCNA_Modules,46,M5_SharedTurquoise neutrophils,P_value,0.00735
+S6A_WGCNA_Modules,47,M5_SharedTurquoise M1_macro,P_value,0.04455
+S6A_WGCNA_Modules,48,M5_SharedTurquoise M2_macro,P_value,0.04783
+S6A_WGCNA_Modules,49,M5_SharedTurquoise OXPHOS,P_value,0.04324
+S6A_WGCNA_Modules,50,M5_SharedTurquoise glycolysis,P_value,0.04067
+S6A_WGCNA_Modules,51,M5_SharedTurquoise ferroptosis,P_value,0.03311
+S6A_WGCNA_Modules,52,M5_SharedTurquoise pyroptosis,P_value,0.02799
+S6A_WGCNA_Modules,53,M6_SharedBlue donor_type,P_value,0.00526
+S6A_WGCNA_Modules,54,M6_SharedBlue time_point,P_value,0.02101
+S6A_WGCNA_Modules,55,M6_SharedBlue interaction,P_value,0.01926
+S6A_WGCNA_Modules,56,M6_SharedBlue neutrophils,P_value,0.01373
+S6A_WGCNA_Modules,57,M6_SharedBlue M1_macro,P_value,0.03645
+S6A_WGCNA_Modules,58,M6_SharedBlue M2_macro,P_value,0.0253
+S6A_WGCNA_Modules,59,M6_SharedBlue OXPHOS,P_value,0.00497
+S6A_WGCNA_Modules,60,M6_SharedBlue glycolysis,P_value,0.01179
+S6A_WGCNA_Modules,61,M6_SharedBlue ferroptosis,P_value,0.03448
+S6A_WGCNA_Modules,62,M6_SharedBlue pyroptosis,P_value,0.00473
+S6A_WGCNA_Modules,63,M7_MetabolicYellow donor_type,P_value,0.04271
+S6A_WGCNA_Modules,64,M7_MetabolicYellow time_point,P_value,0.02526
+S6A_WGCNA_Modules,65,M7_MetabolicYellow interaction,P_value,0.02455
+S6A_WGCNA_Modules,66,M7_MetabolicYellow neutrophils,P_value,0.03003
+S6A_WGCNA_Modules,67,M7_MetabolicYellow M1_macro,P_value,0.04141
+S6A_WGCNA_Modules,68,M7_MetabolicYellow M2_macro,P_value,0.01804
+S6A_WGCNA_Modules,69,M7_MetabolicYellow OXPHOS,P_value,0.03422
+S6A_WGCNA_Modules,70,M7_MetabolicYellow glycolysis,P_value,0.02872
+S6A_WGCNA_Modules,71,M7_MetabolicYellow ferroptosis,P_value,0.01408
+S6A_WGCNA_Modules,72,M7_MetabolicYellow pyroptosis,P_value,0.04405
+S6A_WGCNA_Modules,73,M8_ImmunePink donor_type,P_value,0.04007
+S6A_WGCNA_Modules,74,M8_ImmunePink time_point,P_value,0.03326
+S6A_WGCNA_Modules,75,M8_ImmunePink interaction,P_value,0.04268
+S6A_WGCNA_Modules,76,M8_ImmunePink neutrophils,P_value,0.0435
+S6A_WGCNA_Modules,77,M8_ImmunePink M1_macro,P_value,0.03571
+S6A_WGCNA_Modules,78,M8_ImmunePink M2_macro,P_value,0.04201
+S6A_WGCNA_Modules,79,M8_ImmunePink OXPHOS,P_value,0.03518
+S6A_WGCNA_Modules,80,M8_ImmunePink glycolysis,P_value,0.03433
+S6A_WGCNA_Modules,81,M8_ImmunePink ferroptosis,P_value,0.03131
+S6A_WGCNA_Modules,82,M8_ImmunePink pyroptosis,P_value,0.03788
+S9_PGD_Signature_Genes,3,DCD_signature NDUFA1,LASSO_Coef,0.3143
+S9_PGD_Signature_Genes,4,DCD_signature COX5B,LASSO_Coef,0.3116
+S9_PGD_Signature_Genes,5,DCD_signature ATP5F1,LASSO_Coef,0.0588
+S9_PGD_Signature_Genes,6,DCD_signature LDHA,LASSO_Coef,0.2977
+S9_PGD_Signature_Genes,7,DCD_signature PKM,LASSO_Coef,0.0887
+S9_PGD_Signature_Genes,8,DCD_signature HK2,LASSO_Coef,0.1505
+S9_PGD_Signature_Genes,9,DCD_signature GPX4,LASSO_Coef,0.2731
+S9_PGD_Signature_Genes,10,DCD_signature SLC7A11,LASSO_Coef,0.0982
+S9_PGD_Signature_Genes,11,DCD_signature ACSL4,LASSO_Coef,0.2954
+S9_PGD_Signature_Genes,12,DCD_signature FTH1,LASSO_Coef,0.2996
+S9_PGD_Signature_Genes,13,DBD_signature NLRP3,LASSO_Coef,0.2022
+S9_PGD_Signature_Genes,14,DBD_signature CASP1,LASSO_Coef,0.0519
+S9_PGD_Signature_Genes,15,DBD_signature GSDMD,LASSO_Coef,0.1361
+S9_PGD_Signature_Genes,16,DBD_signature CXCL8,LASSO_Coef,0.2351
+S9_PGD_Signature_Genes,17,DBD_signature IL1B,LASSO_Coef,0.3444
+S9_PGD_Signature_Genes,18,DBD_signature TNF,LASSO_Coef,0.2395
+S9_PGD_Signature_Genes,19,DBD_signature CD86,LASSO_Coef,0.1279
+S9_PGD_Signature_Genes,20,DBD_signature STAT1,LASSO_Coef,0.2402
+S9_PGD_Signature_Genes,21,"Shared TNF, IL1B, HIF1A",LASSO_Coef,0.212

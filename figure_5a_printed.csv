@@ -1,0 +1,16 @@
+figure_row,workbook_cell_type,DCD_Pre,DCD_Post,DBD_Pre,DBD_Post
+Naive B,B_cells_naive,0.04,0.04,0.06,0.09
+Memory B,,0.08,0.05,0.03,0.05
+Plasma,Plasma_cells,0.06,0.04,0.02,0.12
+CD8 T,CD8_T_cells,0.06,0.10,0.08,0.14
+CD4 Naive T,,0.03,0.05,0.08,0.04
+CD4 Memory T,CD4_memory_T,0.03,0.08,0.07,0.12
+Treg,Tregs,0.02,0.03,0.04,0.06
+NK,NK_cells,0.07,0.05,0.03,0.11
+Monocyte,Monocytes,0.06,0.06,0.06,0.11
+M1 Mac,M1_Macrophages,0.06,0.06,0.05,0.15
+M2 Mac,M2_Macrophages,0.02,0.08,0.03,0.03
+DC,,0.08,0.04,0.05,0.03
+Neutrophil,Neutrophils,0.07,0.18,0.02,0.08
+Eosinophil,Eosinophils,0.03,0.08,0.07,0.02
+Mast,Mast_cells,0.03,0.02,0.04,0.05

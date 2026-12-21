@@ -1,0 +1,9 @@
+panel,group,file_values,reproduced_cells,file_values_on_a_plotted_dot,plotted_dot_blobs,plotted_blobs_outside_file_range,file_x_range,file_y_range,tolerance,printed_labels_compared,labels_equal_to_file
+Fig. 1B,DCD_specific,80,80,9,95,83,0.51 to 2.97,1.40 to 3.52,6 px,,
+Fig. 1B,DBD_specific,70,70,5,138,130,-2.98 to -0.57,1.41 to 3.17,6 px,,
+Fig. 1B,Shared_IRI,50,50,50,,,-0.29 to 0.29,0.10 to 0.95,6 px,,
+Fig. 1C,DCD_specific,80,80,43,36,20,-0.48 to 0.49,0.53 to 2.98,6 px,,
+Fig. 1C,DBD_specific,70,70,37,39,19,0.63 to 2.98,-0.47 to 0.50,6 px,,
+Fig. 1C,Shared_IRI,50,50,3,48,45,0.33 to 1.91,0.33 to 1.97,6 px,,
+Fig. 5A,Proportion (12 cell types named in both),60,60,,,,,,2 decimals,48,8
+Fig. 6A,Correlation (7 modules x 6 traits named in both),80,68,,,,,,±0.005,42,1

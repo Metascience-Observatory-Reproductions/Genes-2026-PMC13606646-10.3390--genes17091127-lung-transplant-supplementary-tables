@@ -1,0 +1,6 @@
+sheet_row,GEO_ID,Design,Platform,N,Role,Year
+3,GSE18995,DCD vs DBD x Pre/Post-IRI,Affymetrix HG-U133 Plus 2.0,35,Core discovery,2009
+4,GSE127003,DBD CIT vs R2H,Affymetrix,92,DBD validation,2018
+5,GSE268041,CIT vs R2H (mixed donors),Affymetrix,108,Generalization,2025
+6,GSE9102,PGD vs non-PGD,Affymetrix,26,PGD outcome,2013
+7,GSE8021,PGD vs non-PGD,Affymetrix,50,PGD outcome,2008

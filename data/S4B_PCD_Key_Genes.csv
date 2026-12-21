@@ -1,0 +1,13 @@
+sheet_row,PCD_Type,Gene,DCD_Post_logFC,DBD_Post_logFC,Interaction_FDR
+3,Necroptosis,RIPK1,0.526,1.428,0.00794
+4,Necroptosis,RIPK3,2.422,0.553,0.01717
+5,Necroptosis,MLKL,0.671,1.995,0.02059
+6,Ferroptosis,GPX4,1.691,0.414,0.03025
+7,Ferroptosis,SLC7A11,0.92,1.827,0.009
+8,Ferroptosis,ACSL4,0.881,0.362,0.01941
+9,Pyroptosis,NLRP3,1.63,0.412,0.03125
+10,Pyroptosis,GSDMD,1.407,1.191,0.01819
+11,Pyroptosis,CASP1,1.302,1.251,0.00705
+12,Apoptosis,BAX,0.864,1.765,0.0379
+13,Apoptosis,BCL2,1.247,0.76,0.02612
+14,Apoptosis,CASP3,1.317,0.343,0.00709
