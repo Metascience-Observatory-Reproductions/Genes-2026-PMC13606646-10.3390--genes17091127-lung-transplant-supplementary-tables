@@ -3,7 +3,7 @@
 **Summary**
 
 - 1,163 cells in eight sheets of the paper's supplementary workbook are reproduced exactly by one NumPy program: `np.random.seed(42)`, then 1,176 uniform draws (`np.random.uniform(low, high)`) in the order of the sheets. The cells are interaction logFC and FDR (Table S2A), DCD and DBD logFC (S2B), ssGSEA and PCD score SDs (S3C, S4A), key-gene logFC and FDR (S4B), CIBERSORTx proportions and SDs (S5), WGCNA module–trait correlations and P values (S6A) and LASSO coefficients (S9).
-- Each block's range and size follow the sheet's own categories: for example 80 DCD-specific, 70 DBD-specific and 50 shared genes in S2A/S2B, the counts that Table S2C gives as "Shown_in_S2A". In S5, the Post-reperfusion proportions add a fixed shift per cell type, a whole multiple of 0.01. In S6A, 12 of the 80 correlations are two-decimal values instead of the stream's value.
+- Each block's range and size follow the sheet's own categories: for example 80 DCD-specific, 70 DBD-specific and 50 shared genes in S2A/S2B, the counts that Table S2C gives as "Shown_in_S2A". In S5, the Post-reperfusion proportions add a fixed shift for each cell type and Post group, a whole multiple of 0.01. In S6A, 12 of the 80 correlations are two-decimal values instead of the stream's value.
 - The paper presents these as results of its analysis of public GEO data (limma, ssGSEA, CIBERSORTx, WGCNA, LASSO), says "All statistical analyses were performed in R 4.3.0", and points to the supplement for the results. It does not say that any value was simulated.
 - The workbook is not what Figures 1B, 1C, 5A and 6A plot: 8 of 48 Fig. 5A labels and 1 of 42 Fig. 6A labels equal the workbook values, and the plotted dot clusters of Fig. 1B/1C lie in other ranges. Within the workbook, all 80 S6A P values are below 0.05, while a Pearson test at the paper's n = 35 gives P > 0.05 for 32 of the listed correlations.
 
@@ -156,7 +156,7 @@ for gene in range(12):
     s4b.append((dcd_post_logfc, dbd_post_logfc, interaction_fdr))
 
 # Table S5, 15 cell types x 4 groups, drawn row by row: Proportion, then SD.
-# Proportion = uniform(0.01, 0.10) plus a fixed shift for the cell type in the Post groups.
+# Proportion = uniform(0.01, 0.10) plus a fixed shift for the cell type and Post group.
 cell_types = ["Neutrophils", "M1_Macrophages", "M2_Macrophages", "CD8_T_cells", "CD4_memory_T",
               "Tregs", "Plasma_cells", "B_cells_naive", "NK_cells", "Monocytes", "DC_resting",
               "DC_activated", "Mast_cells", "Eosinophils", "T_helper"]
@@ -219,7 +219,7 @@ with open("generated.csv", "w", newline="") as f:
 
 - **Distributions.** Each value is one uniform draw on a round interval, rounded as the workbook prints it. The intervals follow each category: positive interaction logFC for DCD-specific genes, negative for DBD-specific, −0.3 to 0.3 for shared; FDR below 0.04 for specific genes, 0.1–0.8 for shared; module–trait P values 0.001–0.05.
 - **Stream positions.** One seed, draws 0–1175 in sheet order (S2A, S2B, S3C, S4A, S4B, S5, S6A, S9). S2A/S2B columns are drawn category by category; S4B and S5 row by row. Draw 1156 matches no cell.
-- **S5 shifts.** In 32 rows the proportion is the draw itself; in the other 28 (Post groups) it is the draw plus a per-cell-type constant, a multiple of 0.01 from −0.02 to 0.15. The constants are read off the data (published − `(0.01 + 0.09u)` is a multiple of 0.01 to all four decimals in all 60 rows). One result is a negative proportion, −0.0088.
+- **S5 shifts.** In 32 rows the proportion is the draw itself; in the other 28 (Post groups) it is the draw plus a constant for its cell type and Post group, a multiple of 0.01 from −0.02 to 0.15. The constants are read off the data (published − `(0.01 + 0.09u)` is a multiple of 0.01 to all four decimals in all 60 rows). One result is a negative proportion, −0.0088.
 - **S6A.** The program writes the stream's value for all 80 correlations; 12 published cells hold other values ("Not explained").
 - **Not derived.** No column is computed from another (observation 1).
 - The paper does not say these values were simulated.

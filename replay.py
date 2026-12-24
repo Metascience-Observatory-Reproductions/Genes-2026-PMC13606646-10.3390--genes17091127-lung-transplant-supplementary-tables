@@ -75,7 +75,7 @@ for r in S4B:
                               (0.001, 0.04, "Interaction_FDR", 5)]:
         v, p = draw(low, high)
         add(f"S4B {col}", "S4B_PCD_Key_Genes", [r], ["PCD_Type", "Gene"], col, [v], p, d)
-# Table S5: row by row, Proportion (plus the cell type's shift in the Post groups), then SD
+# Table S5: row by row, Proportion (plus the shift for the cell type and Post group), then SD
 POST_SHIFT = {
     "Neutrophils": (0.15, 0.05), "M1_Macrophages": (0.02, 0.12), "M2_Macrophages": (0.08, -0.02),
     "CD8_T_cells": (0.03, 0.06), "CD4_memory_T": (0.02, 0.04), "Tregs": (0.01, 0.02),
